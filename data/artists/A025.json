@@ -1,0 +1,41 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A025",
+    "name": "嚴鈴",
+    "coreName": "嚴鈴",
+    "slug": "/嚴鈴",
+    "portrait": "https://lh3.googleusercontent.com/d/1WoZfOmoByG8hXyw4aqyif-oDZ20MEaUR=w1600",
+    "bio1": "新竹人，23歲，通常都用油彩畫畫。",
+    "bio2": "天蠍座上升水瓶，喜歡吃可麗餅跟開心果冰淇淋。",
+    "education": [
+      "2024 國立臺灣藝術大學美術學系日間部"
+    ],
+    "soloExh": [
+      "2025 「Swimming Flowers」，起居蟹hermit，台北",
+      "2023 「Harmonious Days」，衛星，台北"
+    ],
+    "groupExh": [
+      "2025 「Ten Out of Ten」，起居蟹hermit，台北",
+      "2024 「Couple of Marriage and Escape」",
+      "2024 「赤潮聲｜浮浮」，台藝大北區藝術聚落、美術大樓，新北",
+      "2023 「Floating Day-Fly ^-^BB Plan」，唯藝術展覽空間，台北",
+      "2023 「Souls Dialogues」",
+      "2022「現在與永遠」，台北國際藝術村，台北",
+      "2022 「Parallel Paradise」，新北"
+    ],
+    "awards": [],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0109",
+      "artist": "嚴鈴",
+      "title": "HANA",
+      "image": "https://lh3.googleusercontent.com/d/1gzq4sOwS8sITJGg0IIcrbJTI9TT_cbQ5=w1600",
+      "medium": "油彩、畫布",
+      "dimensions": "53 公分 × 45,5 公分",
+      "year": "2025"
+    }
+  ]
+}

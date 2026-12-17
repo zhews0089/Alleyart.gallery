@@ -1,6 +1,6 @@
 // 單一展覽共用渲染模組（供 index.html 當期展覽 與 exhibition.html 共用）
 // 規則：呈現主視覺與論述、參展藝術家圓形頭像（連至 artist.html?id=）與展覽紀錄照網格，不顯示展出作品清單。
-import { el, renderPlainParagraphs, replaceContent, sanitizeUrl } from './dom.js';
+import { el, renderPlainParagraphs, replaceContent, resizeImageUrl, sanitizeUrl } from './dom.js';
 import { openLightbox } from './lightbox.js';
 
 /**
@@ -28,7 +28,8 @@ export function renderExhibitionView(container, data, options = {}) {
     document.title = `${exh.title} — 巷藝術 Alley Art`;
   }
 
-  const posterUrl = sanitizeUrl(exh.poster);
+  const posterFullUrl = sanitizeUrl(exh.poster);
+  const posterThumbUrl = resizeImageUrl(exh.poster, 1200);
   const isCurrent = String(exh.status || '').includes('展出中');
 
   const metaChildren = [];
@@ -54,7 +55,7 @@ export function renderExhibitionView(container, data, options = {}) {
   const metaCol = el('div', { className: 'exhibition-meta-col' }, metaChildren);
   const heroChildren = [];
 
-  if (posterUrl) {
+  if (posterFullUrl) {
     const posterWrap = el(
       'button',
       {
@@ -63,15 +64,17 @@ export function renderExhibitionView(container, data, options = {}) {
         'aria-label': `放大檢視「${exh.title || '展覽'}」主視覺海報`,
         onClick: () =>
           openLightbox({
-            src: posterUrl,
+            src: posterFullUrl,
             title: exh.title || '',
             subtitle: exh.dateDisplay || '',
           }),
       },
       el('img', {
         className: 'exhibition-poster',
-        src: posterUrl,
+        src: posterThumbUrl,
         alt: exh.title ? `${exh.title} 主視覺` : '展覽主視覺',
+        decoding: 'async',
+        fetchpriority: 'high',
       })
     );
     heroChildren.push(posterWrap);
@@ -80,7 +83,7 @@ export function renderExhibitionView(container, data, options = {}) {
 
   const heroSection = el(
     'section',
-    { className: posterUrl ? 'exhibition-hero' : 'exhibition-hero no-poster' },
+    { className: posterFullUrl ? 'exhibition-hero' : 'exhibition-hero no-poster' },
     heroChildren
   );
 
@@ -107,7 +110,7 @@ export function renderExhibitionView(container, data, options = {}) {
   const artists = Array.isArray(data.artists) ? data.artists : [];
   if (artists.length > 0) {
     const artistCards = artists.map((artist) => {
-      const portraitUrl = sanitizeUrl(artist.portrait);
+      const portraitUrl = resizeImageUrl(artist.portrait, 300);
       const displayName = artist.coreName || artist.name || '藝術家';
       const avatarRing = el(
         'span',
@@ -118,6 +121,7 @@ export function renderExhibitionView(container, data, options = {}) {
               src: portraitUrl,
               alt: displayName,
               loading: 'lazy',
+              decoding: 'async',
             })
           : el('span', { className: 'artist-avatar-initial' }, displayName.slice(0, 1))
       );
@@ -172,9 +176,10 @@ export function renderExhibitionView(container, data, options = {}) {
         },
         el('img', {
           className: 'media-photo-img',
-          src: sanitizeUrl(item.image),
+          src: resizeImageUrl(item.image, 800),
           alt: item.caption || `${exh.title || '展覽'} 紀錄照 ${idx + 1}`,
           loading: 'lazy',
+          decoding: 'async',
         })
       )
     );

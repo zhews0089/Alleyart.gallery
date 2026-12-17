@@ -1,6 +1,13 @@
 // 合作藝術家總覽頁：呼叫 ?type=artists_list，懸停姓名時背景平滑淡入作品預覽圖
-import { fetchApi } from '../api.js';
-import { createLoadingState, createMessageState, el, replaceContent, sanitizeUrl } from '../dom.js';
+import { fetchApi, prefetchCommonData } from '../api.js';
+import {
+  createLoadingState,
+  createMessageState,
+  el,
+  replaceContent,
+  resizeImageUrl,
+  sanitizeUrl,
+} from '../dom.js';
 import { initLayout } from '../layout.js';
 
 initLayout('artists');
@@ -76,86 +83,96 @@ function createBackgroundStage() {
   return { stage, showImage, clearImage };
 }
 
+function renderArtistsPage(data) {
+  const items = Array.isArray(data && data.items) ? data.items : [];
+
+  if (items.length === 0) {
+    replaceContent(mainEl, createMessageState('目前尚無合作藝術家資料'));
+    return;
+  }
+
+  const bgController = createBackgroundStage();
+  const listEl = el('ul', { className: 'artists-directory' });
+
+  const clearHoverState = () => {
+    listEl.classList.remove('has-hover');
+    const hovered = listEl.querySelectorAll('.artist-list-link.is-hovered');
+    hovered.forEach((node) => node.classList.remove('is-hovered'));
+    bgController.clearImage();
+  };
+
+  items.forEach((artist) => {
+    const displayName = artist.name || artist.fullName || '藝術家';
+    const previewUrl =
+      resizeImageUrl(artist.previewImg, 1200) || resizeImageUrl(artist.portrait, 1200);
+    const thumbUrl = resizeImageUrl(artist.portrait, 200) || resizeImageUrl(artist.previewImg, 200);
+    const href = `artist.html?id=${encodeURIComponent(artist.id || '')}`;
+
+    const linkEl = el(
+      'a',
+      { className: 'artist-list-link', href },
+      el(
+        'span',
+        { className: 'artist-list-left' },
+        thumbUrl
+          ? el('img', {
+              className: 'artist-list-thumb',
+              src: thumbUrl,
+              alt: displayName,
+              loading: 'lazy',
+              decoding: 'async',
+            })
+          : null,
+        el('span', { className: 'artist-list-name' }, displayName)
+      ),
+      el('span', { className: 'artist-list-arrow', 'aria-hidden': 'true' }, '→')
+    );
+
+    const activateHover = () => {
+      listEl.classList.add('has-hover');
+      const prev = listEl.querySelectorAll('.artist-list-link.is-hovered');
+      prev.forEach((node) => node.classList.remove('is-hovered'));
+      linkEl.classList.add('is-hovered');
+      bgController.showImage(previewUrl);
+    };
+
+    linkEl.addEventListener('mouseenter', activateHover);
+    linkEl.addEventListener('focus', activateHover);
+
+    listEl.appendChild(el('li', { className: 'artist-list-item' }, linkEl));
+  });
+
+  listEl.addEventListener('mouseleave', clearHoverState);
+  listEl.addEventListener('focusout', (e) => {
+    if (!listEl.contains(e.relatedTarget)) {
+      clearHoverState();
+    }
+  });
+
+  const header = el(
+    'header',
+    { className: 'page-header' },
+    el('p', { className: 'page-eyebrow' }, 'Artists'),
+    el('h1', { className: 'page-title' }, '合作藝術家')
+  );
+
+  replaceContent(
+    mainEl,
+    bgController.stage,
+    el('div', { className: 'page-container' }, header, listEl)
+  );
+}
+
 async function loadArtists(bypassCache = false) {
   replaceContent(mainEl, createLoadingState('載入藝術家名錄中…'));
 
   try {
-    const data = await fetchApi({ type: 'artists_list' }, { bypassCache });
-    const items = Array.isArray(data && data.items) ? data.items : [];
-
-    if (items.length === 0) {
-      replaceContent(mainEl, createMessageState('目前尚無合作藝術家資料'));
-      return;
-    }
-
-    const bgController = createBackgroundStage();
-    const listEl = el('ul', { className: 'artists-directory' });
-
-    const clearHoverState = () => {
-      listEl.classList.remove('has-hover');
-      const hovered = listEl.querySelectorAll('.artist-list-link.is-hovered');
-      hovered.forEach((node) => node.classList.remove('is-hovered'));
-      bgController.clearImage();
-    };
-
-    items.forEach((artist) => {
-      const displayName = artist.name || artist.fullName || '藝術家';
-      const previewUrl = sanitizeUrl(artist.previewImg) || sanitizeUrl(artist.portrait);
-      const thumbUrl = sanitizeUrl(artist.portrait) || sanitizeUrl(artist.previewImg);
-      const href = `artist.html?id=${encodeURIComponent(artist.id || '')}`;
-
-      const linkEl = el(
-        'a',
-        { className: 'artist-list-link', href },
-        el(
-          'span',
-          { className: 'artist-list-left' },
-          thumbUrl
-            ? el('img', {
-                className: 'artist-list-thumb',
-                src: thumbUrl,
-                alt: displayName,
-                loading: 'lazy',
-              })
-            : null,
-          el('span', { className: 'artist-list-name' }, displayName)
-        ),
-        el('span', { className: 'artist-list-arrow', 'aria-hidden': 'true' }, '→')
-      );
-
-      const activateHover = () => {
-        listEl.classList.add('has-hover');
-        const prev = listEl.querySelectorAll('.artist-list-link.is-hovered');
-        prev.forEach((node) => node.classList.remove('is-hovered'));
-        linkEl.classList.add('is-hovered');
-        bgController.showImage(previewUrl);
-      };
-
-      linkEl.addEventListener('mouseenter', activateHover);
-      linkEl.addEventListener('focus', activateHover);
-
-      listEl.appendChild(el('li', { className: 'artist-list-item' }, linkEl));
-    });
-
-    listEl.addEventListener('mouseleave', clearHoverState);
-    listEl.addEventListener('focusout', (e) => {
-      if (!listEl.contains(e.relatedTarget)) {
-        clearHoverState();
-      }
-    });
-
-    const header = el(
-      'header',
-      { className: 'page-header' },
-      el('p', { className: 'page-eyebrow' }, 'Artists'),
-      el('h1', { className: 'page-title' }, '合作藝術家')
+    const data = await fetchApi(
+      { type: 'artists_list' },
+      { bypassCache, onUpdate: renderArtistsPage }
     );
-
-    replaceContent(
-      mainEl,
-      bgController.stage,
-      el('div', { className: 'page-container' }, header, listEl)
-    );
+    renderArtistsPage(data);
+    prefetchCommonData('artists_list');
   } catch (err) {
     replaceContent(
       mainEl,

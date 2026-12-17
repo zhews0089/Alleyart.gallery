@@ -1,0 +1,64 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A001",
+    "name": "謝賢| HSIEH, HSIEN",
+    "coreName": "謝賢",
+    "slug": "/謝賢",
+    "portrait": "https://lh3.googleusercontent.com/d/1dyyhe4--D-thvHm65vKj2viNbCJHr2nM=w1600",
+    "bio1": "我的創作融合刺青與繪畫實踐，強調身體感知與具身性知覺。我將刺青與繪畫視為持續自我鍛鍊的修行，透過線條與構圖探索形體與精神的極限。",
+    "bio2": "作品常以健美身體與刺青形象的發展與崩解作隱喻，呈現力量、張力與當代社會的矛盾。",
+    "education": [
+      "2020 臺灣藝術大學美術系"
+    ],
+    "soloExh": [
+      "2025「力量圖」，巷藝術，臺北"
+    ],
+    "groupExh": [
+      "2021「假型」寶藏巖國際藝術村，臺北",
+      "2015「瞬間的坦承」樹樂集咖啡，臺北"
+    ],
+    "awards": [
+      "2022- 專業刺青師 | 自由接案 |"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0006",
+      "artist": "謝賢",
+      "title": "大蛇退治圖 Slaying the Giant Serpent",
+      "image": "https://lh3.googleusercontent.com/d/1awSuHTUVL4qNHqQyBnGdMPzGVS7K3ANJ=w1600",
+      "medium": "壓克力、油彩、畫布",
+      "dimensions": "116 公分 × 91 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0009",
+      "artist": "謝賢",
+      "title": "金剛護法像 Vajra Guardian Statue",
+      "image": "https://lh3.googleusercontent.com/d/1gBbCv3Skq7pU5ywca3SU9PhOgGSl0pbX=w1600",
+      "medium": "壓克力、油彩、畫布",
+      "dimensions": "53 公分 × 41 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0013",
+      "artist": "謝賢",
+      "title": "遺跡 Relic",
+      "image": "https://lh3.googleusercontent.com/d/1Pu7AXIvWhKtVtXQ-D11abxSs_Bg2Q_6g=w1600",
+      "medium": "壓克力、油彩、畫布",
+      "dimensions": "72.5 公分 × 53 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0018",
+      "artist": "謝賢",
+      "title": "正展背闊肌 Front Lat Spread Pose",
+      "image": "https://lh3.googleusercontent.com/d/12C0CWrhoUnLtBnikVF30xQSTtBeps75S=w1600",
+      "medium": "壓克力、油彩、畫布",
+      "dimensions": "17.5 公分 × 14 公分",
+      "year": "2025"
+    }
+  ]
+}

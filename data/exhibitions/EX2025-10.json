@@ -1,0 +1,176 @@
+{
+  "type": "exhibition",
+  "exhibition": {
+    "id": "EX2025-10",
+    "status": "過往",
+    "title": "鄰居湊熱鬧",
+    "dateDisplay": "2025.10.13 - 2025.11.21",
+    "poster": "https://lh3.googleusercontent.com/d/1HU_PdYEFu-KZ2nP0Gj7zuqKCu6XBiF7R=w1600",
+    "artistsText": "王毓淞、吳博融、李妍、李炘明、汪冠廷、林于哲、張大仁、莊品彥、許哲維、郭芷伶、郭品彤、陳羿叡、彭于芹、曾崧耘、馮鈺茵、黃志翔、黃思喆、黃柏霖、黃歆蓓、蔡汶澄、蔡昱奇、駱宜羚、嚴鈴",
+    "statement": "巷藝術首檔展覽，以Open Call的方式徵集來自不同年齡層和背景的藝術家共襄盛舉。我們希望透過這次的徵件，邀請大家一起來「湊熱鬧」，不論是住在附近的鄰居，或是藝文領域中的鄰居，都歡迎大家帶著自己的作品來報名！讓巷藝術成為大家生活中的一個可以交流、休息的角落，同時也表達我們的核心：\n邀請鄰居一起走進藝術，讓藝術貼近生活，成為彼此的鄰居"
+  },
+  "artists": [
+    {
+      "id": "A003",
+      "name": "王毓淞",
+      "coreName": "王毓淞",
+      "slug": "/王毓淞",
+      "portrait": "https://lh3.googleusercontent.com/d/1sds_TcRgageAzpnJZyV2xJZvrcd3mARI=w1600"
+    },
+    {
+      "id": "A004",
+      "name": "吳博融",
+      "coreName": "吳博融",
+      "slug": "/吳博融",
+      "portrait": "https://lh3.googleusercontent.com/d/1dNAxIFVvZYi4VUxI_wUyUqf4mWf1Q5-N=w1600"
+    },
+    {
+      "id": "A005",
+      "name": "李妍",
+      "coreName": "李妍",
+      "slug": "/李妍",
+      "portrait": "https://lh3.googleusercontent.com/d/1gbdnCNn7fW3WBF3ZbFYgdtNaeCDnb0It=w1600"
+    },
+    {
+      "id": "A006",
+      "name": "李炘明",
+      "coreName": "李炘明",
+      "slug": "/李炘明-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1AxXUbkZdr_rDyxoltBX1ppDniVpULOSS=w1600"
+    },
+    {
+      "id": "A007",
+      "name": "汪冠廷",
+      "coreName": "汪冠廷",
+      "slug": "/汪冠廷-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1u2OM6iPvgzfpiN7y0IWDEghxgMlePG_V=w1600"
+    },
+    {
+      "id": "A008",
+      "name": "林于哲",
+      "coreName": "林于哲",
+      "slug": "/林于哲-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1PPsbsWxjLByvcQsJ_dysohX6usPp44KU=w1600"
+    },
+    {
+      "id": "A009",
+      "name": "張大仁",
+      "coreName": "張大仁",
+      "slug": "/張大仁-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1LajvLcSgk76Fs-j4Kfc6TtEWrFQ7F2uz=w1600"
+    },
+    {
+      "id": "A010",
+      "name": "莊品彥",
+      "coreName": "莊品彥",
+      "slug": "/莊品彥",
+      "portrait": "https://lh3.googleusercontent.com/d/11NZdCdiMy2D8woUdQB1oxV6wSTeUSAbv=w1600"
+    },
+    {
+      "id": "A011",
+      "name": "許哲維",
+      "coreName": "許哲維",
+      "slug": "/shuzhewei",
+      "portrait": "https://lh3.googleusercontent.com/d/1_uE9qNVz4b4MtCxXnkBD8OTVsGyNvmfk=w1600"
+    },
+    {
+      "id": "A012",
+      "name": "郭芷伶",
+      "coreName": "郭芷伶",
+      "slug": "/郭芷伶-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1BoHu1bw4SSSQF6WCf2GnfCH6Uq-A3MAj=w1600"
+    },
+    {
+      "id": "A013",
+      "name": "郭品彤",
+      "coreName": "郭品彤",
+      "slug": "/郭品彤-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1RqIICsBIzWXLi5IfYJ09M_IDEHtzQlY1=w1600"
+    },
+    {
+      "id": "A014",
+      "name": "陳羿叡",
+      "coreName": "陳羿叡",
+      "slug": "/陳羿叡-1",
+      "portrait": "https://lh3.googleusercontent.com/d/15dV2Vn1Z7nFZ6bNsuztPSG_cGGMNQa0_=w1600"
+    },
+    {
+      "id": "A015",
+      "name": "彭于芹",
+      "coreName": "彭于芹",
+      "slug": "/彭于芹-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1NOYpK2BDPUcr7c7Pt6cmZkVt480jfUgG=w1600"
+    },
+    {
+      "id": "A016",
+      "name": "曾崧耘",
+      "coreName": "曾崧耘",
+      "slug": "/曾崧耘-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1s3kaGbiYgFU_sv3nOKDnpiCBSYZ4LovH=w1600"
+    },
+    {
+      "id": "A017",
+      "name": "馮鈺茵",
+      "coreName": "馮鈺茵",
+      "slug": "/馮鈺茵-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1DrHlh1V6RIuMJXK3PSweCbrjnYxEM_vf=w1600"
+    },
+    {
+      "id": "A019",
+      "name": "黃志翔",
+      "coreName": "黃志翔",
+      "slug": "/黃志翔-1",
+      "portrait": "https://lh3.googleusercontent.com/d/11ZHyF62hcqZOitJQ9wvc8OVaMUQi_NzW=w1600"
+    },
+    {
+      "id": "A020",
+      "name": "黃思喆",
+      "coreName": "黃思喆",
+      "slug": "/黃思喆-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1CFg7SIIUnilbMvHUEmHEjB54NJV2Rmva=w1600"
+    },
+    {
+      "id": "A018",
+      "name": "黃柏霖",
+      "coreName": "黃柏霖",
+      "slug": "/黃柏霖",
+      "portrait": "https://lh3.googleusercontent.com/d/1d8J1nF5ftvoeju3DLkdGWdOfF5b4gfd1=w1600"
+    },
+    {
+      "id": "A021",
+      "name": "黃歆蓓",
+      "coreName": "黃歆蓓",
+      "slug": "/黃歆蓓-1",
+      "portrait": "https://lh3.googleusercontent.com/d/122g5cfDmnwAax9pY_75i7ZdHL0VZExb0=w1600"
+    },
+    {
+      "id": "A022",
+      "name": "蔡汶澄",
+      "coreName": "蔡汶澄",
+      "slug": "/蔡汶澄-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1MwNPh-91dhpfkyc8ysOYO41LIMI6jCzN=w1600"
+    },
+    {
+      "id": "A023",
+      "name": "蔡昱奇",
+      "coreName": "蔡昱奇",
+      "slug": "/蔡昱奇-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1uKv_G5FJz_UvHS1keln28352ysFqU7Li=w1600"
+    },
+    {
+      "id": "A024",
+      "name": "駱宜羚",
+      "coreName": "駱宜羚",
+      "slug": "/駱宜羚-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1_tvvSkelDqBXdpaYnIHwgrGUj0HgQno_=w1600"
+    },
+    {
+      "id": "A025",
+      "name": "嚴鈴",
+      "coreName": "嚴鈴",
+      "slug": "/嚴鈴",
+      "portrait": "https://lh3.googleusercontent.com/d/1WoZfOmoByG8hXyw4aqyif-oDZ20MEaUR=w1600"
+    }
+  ],
+  "media": []
+}

@@ -1,0 +1,60 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A012",
+    "name": "郭芷伶",
+    "coreName": "郭芷伶",
+    "slug": "/郭芷伶-1",
+    "portrait": "https://lh3.googleusercontent.com/d/1BoHu1bw4SSSQF6WCf2GnfCH6Uq-A3MAj=w1600",
+    "bio1": "郭芷伶，2002生於新北，在台北生長學習，算是雙北混血兒。\n對繪畫的熱愛深根於幼年時期，逐漸成長並琢磨，現仍對於美術創作保有赤誠的熱愛及更嚴謹的學習精神。\n目前研究關於材質上的配合，以各種底材與媒劑創作，嘗試強調繪畫中物質本質的表現，並進一步以不同的材料配合及極簡圖像構成畫面。在這樣的形式中，我期待探究繪畫跟材料的本質，也期待觀眾同樣感受到質感組合的視覺變化，以及對於畫面的想像與對話。",
+    "bio2": "",
+    "education": [
+      "2024- 國立臺灣師範大學美術學系碩士班繪畫組",
+      "2024 中國文化大學美術學系"
+    ],
+    "soloExh": [],
+    "groupExh": [
+      "2025 臺師大教授獎學金聯展，德群畫廊，台北",
+      "2024「不成寐」文大畢業展，松山文創園區四號倉庫，台北",
+      "「Rekindle and Reborn」小型創作展",
+      "2021「人間花絮」聯展",
+      "2021 中國文化大學系展，松山文創園區三號倉庫，台北"
+    ],
+    "awards": [
+      "2025 王瓊麗教授素描創作獎學金 佳作",
+      "2023 文大畢業作品審查 優選",
+      "2023 第26屆聯邦美術新人獎初選 入圍",
+      "2021 系展油畫/攝影類 入選"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0088",
+      "artist": "郭芷伶",
+      "title": "一種細雨連綿",
+      "image": "https://lh3.googleusercontent.com/d/1KPmrJzhJUdWdKiWljFPDI1BNOFy6o37m=w1600",
+      "medium": "粉蠟筆、布面",
+      "dimensions": "68公分 × 7.5公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0089",
+      "artist": "郭芷伶",
+      "title": "一種煙霧氤氳",
+      "image": "https://lh3.googleusercontent.com/d/1neyuRwxoRP9hC6QdCUfKSvJB7_TZ1IVf=w1600",
+      "medium": "粉蠟筆、布面",
+      "dimensions": "68公分 × 7.5公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0115",
+      "artist": "郭芷伶",
+      "title": "禮物",
+      "image": "https://lh3.googleusercontent.com/d/1beB9GhXC3MFsU3mk8RpN_S0gRx-nN2hk=w1600",
+      "medium": "布、繡線",
+      "dimensions": "19.5 x 10 cm",
+      "year": "2026"
+    }
+  ]
+}

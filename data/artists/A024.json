@@ -1,0 +1,36 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A024",
+    "name": "駱宜羚",
+    "coreName": "駱宜羚",
+    "slug": "/駱宜羚-1",
+    "portrait": "https://lh3.googleusercontent.com/d/1_tvvSkelDqBXdpaYnIHwgrGUj0HgQno_=w1600",
+    "bio1": "駱宜羚 高雄人 喜歡探索不同的形狀和材質 同時作為穿環師也喜歡在人體上做不同的穿刺實驗",
+    "bio2": "北藝大在學生",
+    "education": [],
+    "soloExh": [],
+    "groupExh": [
+      "2025 「Ten Out of Ten」，起居蟹hermit，台北",
+      "2024 「Couple of Marriage and Escape」",
+      "2024 「赤潮聲｜浮浮」，台藝大北區藝術聚落、美術大樓，新北",
+      "2023 「Floating Day-Fly ^-^BB Plan」，唯藝術展覽空間，台北",
+      "2023 「Souls Dialogues」",
+      "2022「現在與永遠」，台北國際藝術村，台北",
+      "2022 「Parallel Paradise」，新北"
+    ],
+    "awards": [],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0108",
+      "artist": "駱宜羚",
+      "title": "說不出口的表情",
+      "image": "https://lh3.googleusercontent.com/d/1eLYAW4VgpSoppGmtoEsIBx54YhKLh5xW=w1600",
+      "medium": "布、線",
+      "dimensions": "14 公分 × 15 公分，二件組",
+      "year": "2025"
+    }
+  ]
+}

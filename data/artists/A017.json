@@ -1,0 +1,40 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A017",
+    "name": "馮鈺茵",
+    "coreName": "馮鈺茵",
+    "slug": "/馮鈺茵-1",
+    "portrait": "https://lh3.googleusercontent.com/d/1DrHlh1V6RIuMJXK3PSweCbrjnYxEM_vf=w1600",
+    "bio1": "喜歡以版畫形式展現日常裡與「食」的緊密關係。\n.\n.\n.\n心圍繞在蛋糕上\n將自己收藏的全部蛋糕都帶在身上",
+    "bio2": "",
+    "education": [
+      "2024 國立台灣藝術大學美術學系"
+    ],
+    "soloExh": [],
+    "groupExh": [
+      "2024 「赤潮聲｜浮浮」，台藝大北區藝術聚落、美術大樓，新北，臺灣",
+      "2023 叢生_第5回兩岸藝術院優秀畢業作品展示會，浙江省，中國",
+      "2023 靈魂對白109級班展，新北，臺灣",
+      "2023 112年師生美展，新北，臺灣",
+      "2022 110年師生美展，新北，臺灣",
+      "2021 臺大牙醫共同聯展，臺北，臺灣"
+    ],
+    "awards": [
+      "2023 師生美展 優選 鄭麗雲創作獎",
+      "2021 師生美展 第一名 板橋南區扶輪社傑出創作獎"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0096",
+      "artist": "馮鈺茵",
+      "title": "圓舞曲",
+      "image": "https://lh3.googleusercontent.com/d/1ml4hnRBGzzV2ErqehUajN1y1jT1gch5t=w1600",
+      "medium": "油印木刻版、黃素描紙",
+      "dimensions": "38 公分 × 52 公分",
+      "year": "2023"
+    }
+  ]
+}

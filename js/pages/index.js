@@ -1,5 +1,5 @@
 // 首頁：自動呼叫 ?type=exhibition&id=current 呈現當期展覽
-import { fetchApi } from '../api.js';
+import { fetchApi, prefetchCommonData } from '../api.js';
 import { createLoadingState, createMessageState, replaceContent } from '../dom.js';
 import { renderExhibitionView } from '../exhibition-view.js';
 import { initLayout } from '../layout.js';
@@ -12,8 +12,15 @@ async function loadCurrentExhibition(bypassCache = false) {
   replaceContent(mainEl, createLoadingState('載入當期展覽中…'));
 
   try {
-    const data = await fetchApi({ type: 'exhibition', id: 'current' }, { bypassCache });
+    const data = await fetchApi(
+      { type: 'exhibition', id: 'current' },
+      {
+        bypassCache,
+        onUpdate: (fresh) => renderExhibitionView(mainEl, fresh, { showBackLink: false }),
+      }
+    );
     renderExhibitionView(mainEl, data, { showBackLink: false });
+    prefetchCommonData('exhibition');
   } catch (err) {
     replaceContent(
       mainEl,

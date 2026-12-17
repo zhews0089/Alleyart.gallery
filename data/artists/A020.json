@@ -1,0 +1,134 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A020",
+    "name": "黃思喆",
+    "coreName": "黃思喆",
+    "slug": "/黃思喆-1",
+    "portrait": "https://lh3.googleusercontent.com/d/1CFg7SIIUnilbMvHUEmHEjB54NJV2Rmva=w1600",
+    "bio1": "23歲，高雄人，經歷過的事情跟大多數人所經歷的大致相同，對所有事情都沒有太多執著，（可能對畫圖也沒有比較多一點），但說到底也只是有種非得去動手做點什麼的衝動。對藝術的品味極爲一般，並沒有那種洞見的特質，只想在這個社會裡當一個小丑，才會去搞創作，但目前拿不到執照，所以是實習小丑。",
+    "bio2": "",
+    "education": [
+      "2025-台師大美術系創作組碩士",
+      "2024台師大美術系繪畫組學士"
+    ],
+    "soloExh": [],
+    "groupExh": [
+      "2021 「台師大師生精品聯展」，凱奧藝術，台北",
+      "2022 「基礎人物繪畫(１) 五人聯展」，德群畫廊，台北",
+      "2024 「溼」三人聯展，貳月咖啡，台北",
+      "2024 「藝術新聲」，大墩藝廊，台中"
+    ],
+    "awards": [
+      "2020 師大美術系系展 水彩類 第三名",
+      "2022 師大美術系系展 水彩類 第二名",
+      "2022 師大美術系系展 油畫類 第三名",
+      "2023 宜蘭美術獎 佳作",
+      "2023 聯邦印象大獎 入選獎",
+      "2024 師大美術系113級畢業展 優選",
+      "2024 新北美展 入選獎"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0031",
+      "artist": "黃思喆",
+      "title": "慢慢的走、靜靜的走",
+      "image": "https://lh3.googleusercontent.com/d/134htrZQTYHaEXvcESGoa60ab-Z5K5WJc=w1600",
+      "medium": "壓克力、畫布",
+      "dimensions": "53cm x 33cm",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0032",
+      "artist": "黃思喆",
+      "title": "針",
+      "image": "https://lh3.googleusercontent.com/d/1qmR4J3ptErXUpUMSiLAq-CoRGWT1swtl=w1600",
+      "medium": "壓克力、畫布",
+      "dimensions": "33cm x 24cm",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0033",
+      "artist": "黃思喆",
+      "title": "紅",
+      "image": "https://lh3.googleusercontent.com/d/142bGTBezM9mPtlA-ku86uNPnWhNNWNei=w1600",
+      "medium": "壓克力、畫布",
+      "dimensions": "33cm x 24cm",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0034",
+      "artist": "黃思喆",
+      "title": "Ｇ？",
+      "image": "https://lh3.googleusercontent.com/d/1EtOPgqVxMekAWF7A0m9YAGL5uStvlP4I=w1600",
+      "medium": "壓克力、畫布",
+      "dimensions": "45cm x 60cm",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0035",
+      "artist": "黃思喆",
+      "title": "無題",
+      "image": "https://lh3.googleusercontent.com/d/1ha9jFxrdHP7HCTbrsDAsOWG5UQt2gM4P=w1600",
+      "medium": "壓克力、木板、畫布",
+      "dimensions": "91cm x 116.5cm",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0036",
+      "artist": "黃思喆",
+      "title": "無題",
+      "image": "https://lh3.googleusercontent.com/d/13GaPYTSLjEpQbagcZ2bFdMH7nF6-6ORs=w1600",
+      "medium": "壓克力、畫布",
+      "dimensions": "91cm x 116.5cm",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0037",
+      "artist": "黃思喆",
+      "title": "無題",
+      "image": "https://lh3.googleusercontent.com/d/13gM-zWcYa-hbG6dp8UtNZQm7xkC9-PkH=w1600",
+      "medium": "壓克力、木板、畫布",
+      "dimensions": "91cmx116.5cm",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0038",
+      "artist": "黃思喆",
+      "title": "搖曳中的慾幻",
+      "image": "https://lh3.googleusercontent.com/d/1d53om54EErnLABhnHcQ5eZGpyltAJN5f=w1600",
+      "medium": "壓克力、畫布",
+      "dimensions": "41cm x 27cm",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0039",
+      "artist": "黃思喆",
+      "title": "Góa tńg lâi ah",
+      "image": "https://lh3.googleusercontent.com/d/10kydoOMbsrNPtWp_SyHWP1spYOaDyJsq=w1600",
+      "medium": "油畫、畫布",
+      "dimensions": "45.5cm x 33cm",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0099",
+      "artist": "黃思喆",
+      "title": "×××",
+      "image": "https://lh3.googleusercontent.com/d/15L41g0UPRI59CvKX9JI23oVymrY_czri=w1600",
+      "medium": "壓克力，畫布",
+      "dimensions": "53 公分 × 41 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0100",
+      "artist": "黃思喆",
+      "title": "!",
+      "image": "https://lh3.googleusercontent.com/d/13z-lED7ElbocvvVau6DsZJp3M1wH0hOG=w1600",
+      "medium": "壓克力，畫布",
+      "dimensions": "30 公分 × 30公分",
+      "year": "2025"
+    }
+  ]
+}

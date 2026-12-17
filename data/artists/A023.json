@@ -1,0 +1,59 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A023",
+    "name": "蔡昱奇",
+    "coreName": "蔡昱奇",
+    "slug": "/蔡昱奇-1",
+    "portrait": "https://lh3.googleusercontent.com/d/1uKv_G5FJz_UvHS1keln28352ysFqU7Li=w1600",
+    "bio1": "生於2000年，台灣台中人，現活動於雙北。創作以繪畫為主，關注都市視覺遺留物與時間層疊，探討城市空間中訊息的破碎與遞變，並以抽象形式轉化日常觀看經驗。\n\n蔡昱奇擅於運用刮除、遮蔽、堆疊等繪畫技法，模擬城市牆面上殘膠、破損廣告與褪色痕跡的肌理。\n\n蔡昱奇的作品持續探索平面繪畫在物質性與感知層面的交會，並思索圖像如何在殘留、覆蓋之間成為時間的載體與空間的見證。",
+    "bio2": "國立臺北教育大學藝術與造形設計學系學士，現就讀該系碩士班藝術創作組",
+    "education": [],
+    "soloExh": [],
+    "groupExh": [
+      "2024「屏東獎」特展，屏東美術館，屏東",
+      "2024「蒔花·弄草」，宛儒畫廊，台北",
+      "2024「桃園x新屋藝術進駐交流展」，金山所在，桃園",
+      "2023「到此一遊」，墨爾本",
+      "2022「桃源美展」，桃園市立美術館，桃園"
+    ],
+    "awards": [
+      "屏東獎入選",
+      "桃城美展入選",
+      "國立臺北教育大學系展銀獎",
+      "宜蘭獎入選",
+      "新北美展入選",
+      "磺溪美展入選"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0106",
+      "artist": "蔡昱奇",
+      "title": "絮語1-1",
+      "image": "https://lh3.googleusercontent.com/d/1u9WeGGioco7YCIkpxbDQqwUwqiXaFFLt=w1600",
+      "medium": "壓克力、畫布",
+      "dimensions": "33 公分 × 45.5 公分",
+      "year": "2023"
+    },
+    {
+      "id": "ART-0107",
+      "artist": "蔡昱奇",
+      "title": "絮語1-2",
+      "image": "https://lh3.googleusercontent.com/d/169z0Ti9EN4HxxQ6BDdGnc94sjkJ5oNAW=w1600",
+      "medium": "壓克力、畫布",
+      "dimensions": "33 公分 × 45.5 公分",
+      "year": "2023"
+    },
+    {
+      "id": "ART-0118",
+      "artist": "蔡昱奇",
+      "title": "residue 18",
+      "image": "https://lh3.googleusercontent.com/d/1hmmp9ys2iWk_LFJTyOnBth1YPVG8n7Rq=w1600",
+      "medium": "壓克力顏料、畫布",
+      "dimensions": "30 x 30cm",
+      "year": "2026"
+    }
+  ]
+}

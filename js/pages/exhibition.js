@@ -1,5 +1,5 @@
 // 單一展覽頁：讀取網址 ?id= 呼叫 ?type=exhibition&id={id}
-import { fetchApi } from '../api.js';
+import { fetchApi, prefetchCommonData } from '../api.js';
 import { createLoadingState, createMessageState, getQueryParam, replaceContent } from '../dom.js';
 import { renderExhibitionView } from '../exhibition-view.js';
 import { initLayout } from '../layout.js';
@@ -24,8 +24,15 @@ async function loadExhibition(bypassCache = false) {
   replaceContent(mainEl, createLoadingState('載入展覽內容中…'));
 
   try {
-    const data = await fetchApi({ type: 'exhibition', id: exhibitionId }, { bypassCache });
+    const data = await fetchApi(
+      { type: 'exhibition', id: exhibitionId },
+      {
+        bypassCache,
+        onUpdate: (fresh) => renderExhibitionView(mainEl, fresh, { showBackLink: true }),
+      }
+    );
     renderExhibitionView(mainEl, data, { showBackLink: true });
+    prefetchCommonData('exhibition');
   } catch (err) {
     replaceContent(
       mainEl,

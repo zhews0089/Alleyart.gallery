@@ -1,0 +1,43 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A018",
+    "name": "黃柏霖",
+    "coreName": "黃柏霖",
+    "slug": "/黃柏霖",
+    "portrait": "https://lh3.googleusercontent.com/d/1d8J1nF5ftvoeju3DLkdGWdOfF5b4gfd1=w1600",
+    "bio1": "黃柏霖，2007年出生於台北。只要有畫圖肚子就會超餓，再拜託大家多多投餵我，幫助我繼續畫下去。謝謝大家！",
+    "bio2": "",
+    "education": [
+      "2025- 國立臺北藝術大學美術學系"
+    ],
+    "soloExh": [
+      "「不完美的小碎屑 」, 435藝文特區, 新北"
+    ],
+    "groupExh": [
+      "「Ten out of ten 」, 起居蟹,台北"
+    ],
+    "awards": [],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0101",
+      "artist": "黃柏霖",
+      "title": "借我一張筆記本",
+      "image": "https://lh3.googleusercontent.com/d/1ZWszXOD1P-pzpYOOcC8aIhz6k0BV0Z9h=w1600",
+      "medium": "壓克力顏料、畫布",
+      "dimensions": "24 公分 × 33 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0116",
+      "artist": "黃柏霖",
+      "title": "春風吹又生",
+      "image": "https://lh3.googleusercontent.com/d/1sYHYufoObccHaT9fGk8RkKANaqoNAvdH=w1600",
+      "medium": "壓克力顏料、針葉、畫布",
+      "dimensions": "42 x 32 cm",
+      "year": "2026"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A019",
+    "name": "黃志翔",
+    "coreName": "黃志翔",
+    "slug": "/黃志翔-1",
+    "portrait": "https://lh3.googleusercontent.com/d/11ZHyF62hcqZOitJQ9wvc8OVaMUQi_NzW=w1600",
+    "bio1": "我是來自香港的黃志翔，目前就讀於台師大美術系碩二，我的創作以平面繪畫為主，近期創作主要關注如何透過繪畫來呈現時間性，我主要透過媒材本身的語彙來切入，如繪畫過程的勞動、圖層的重疊、物質的自然特性等，藉此讓作品承載時間的累積與流動。",
+    "bio2": "",
+    "education": [
+      "2024- 國立臺灣師範大學美術系碩士班繪畫組 (MFA)",
+      "2024 中國文化大學，美術系西畫組(BFA)"
+    ],
+    "soloExh": [
+      "2025 「靜夜-黃志翔創作個展」，逸兒山寺 COFFEE COUNTING，台北"
+    ],
+    "groupExh": [
+      "2025  「流光淡影-滬尾之美藝術展」，文錙藝術中心，台灣",
+      "2025 「ART FUTURE藝術未來博覽會」，君悅酒店，台灣",
+      "2024 「第八屆微藝博」，德群畫廊，台灣"
+    ],
+    "awards": [
+      "2025 Kyla Artist Prize, Visual Arts Category, Silver Award",
+      "2022 玉山30畫家畫玉山，國際組，優選"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0097",
+      "artist": "黃志翔",
+      "title": "「……」",
+      "image": "https://lh3.googleusercontent.com/d/1UehtJMKxCsJWG5mlxWaiFdki5ccW8Eq2=w1600",
+      "medium": "水彩、畫布",
+      "dimensions": "27 公分 × 35 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0098",
+      "artist": "黃志翔",
+      "title": "點",
+      "image": "https://lh3.googleusercontent.com/d/1dipicqwgtqG9Mqe6okd10Dk8l0n-9AkX=w1600",
+      "medium": "水彩、畫布",
+      "dimensions": "20 公分 × 20 公分",
+      "year": "2025"
+    }
+  ]
+}

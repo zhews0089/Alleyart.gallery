@@ -1,0 +1,49 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A004",
+    "name": "吳博融",
+    "coreName": "吳博融",
+    "slug": "/吳博融",
+    "portrait": "https://lh3.googleusercontent.com/d/1dNAxIFVvZYi4VUxI_wUyUqf4mWf1Q5-N=w1600",
+    "bio1": "即將滿30歲的台北人，大學後開始往中部發展，目前在彰化伸港經營一間畫室同時在國小兼課，興趣多元打羽球種植物煮飯還有創作!",
+    "bio2": "現為畫室經營者及國小兼任老師",
+    "education": [
+      "2019 國立臺中教育大學美術學系畢業"
+    ],
+    "soloExh": [
+      "2025「沒練基本功以後」，耳畫廊，台北",
+      "2025「綴化的風景」，piece空間，台北",
+      "2023「那天晚上我蹲在文心公園的草皮上」，vision art，台中",
+      "2016「光傾撒於你的樣子」，綻堂，台北"
+    ],
+    "groupExh": [
+      "2025 「鄰居湊熱鬧」，巷藝術，台北",
+      "2023「候鳥與小鳥」，澎湖西嶼竹仔街，澎湖"
+    ],
+    "awards": [
+      "2017 大墩美展水彩類 首獎"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0076",
+      "artist": "吳博融",
+      "title": "酷帥高冷",
+      "image": "https://lh3.googleusercontent.com/d/1Tx63sgn_CHn60wKeEI3d4M010JUOOTlv=w1600",
+      "medium": "壓克力,水性模型噴漆",
+      "dimensions": "41公分 × 31公分",
+      "year": "2022"
+    },
+    {
+      "id": "ART-0077",
+      "artist": "吳博融",
+      "title": "登山者",
+      "image": "https://lh3.googleusercontent.com/d/1KX9JneOLy1QDZHB4C_gTkzMmgMzIbTc7=w1600",
+      "medium": "壓克力,水性模型噴漆",
+      "dimensions": "41公分 × 31公分",
+      "year": "2022"
+    }
+  ]
+}

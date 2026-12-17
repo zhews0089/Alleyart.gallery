@@ -1,0 +1,229 @@
+{
+  "type": "artists_list",
+  "items": [
+    {
+      "id": "A001",
+      "name": "謝賢",
+      "fullName": "謝賢| HSIEH, HSIEN",
+      "slug": "/謝賢",
+      "portrait": "https://lh3.googleusercontent.com/d/1dyyhe4--D-thvHm65vKj2viNbCJHr2nM=w1600",
+      "previewImg": "https://i.postimg.cc/pdPPHy7y/DSC00999-small.jpg"
+    },
+    {
+      "id": "A002",
+      "name": "羅苡心",
+      "fullName": "羅苡心",
+      "slug": "/羅苡心",
+      "portrait": "https://lh3.googleusercontent.com/d/1P_B6hwhj1i6bzBr3a4b3YqdsxrIFBtWl=w1600",
+      "previewImg": "https://i.postimg.cc/HnzQ6rfJ/ming-xin.jpg"
+    },
+    {
+      "id": "A003",
+      "name": "王毓淞",
+      "fullName": "王毓淞",
+      "slug": "/王毓淞",
+      "portrait": "https://lh3.googleusercontent.com/d/1sds_TcRgageAzpnJZyV2xJZvrcd3mARI=w1600",
+      "previewImg": "https://i.postimg.cc/90bLXNkZ/DSC00039.jpg"
+    },
+    {
+      "id": "A004",
+      "name": "吳博融",
+      "fullName": "吳博融",
+      "slug": "/吳博融",
+      "portrait": "https://lh3.googleusercontent.com/d/1dNAxIFVvZYi4VUxI_wUyUqf4mWf1Q5-N=w1600",
+      "previewImg": "https://i.postimg.cc/cCh3B0sN/ku-shuai-gao-leng-(1)-bo-rong-wu-(2).jpg"
+    },
+    {
+      "id": "A005",
+      "name": "李妍",
+      "fullName": "李妍",
+      "slug": "/李妍",
+      "portrait": "https://lh3.googleusercontent.com/d/1gbdnCNn7fW3WBF3ZbFYgdtNaeCDnb0It=w1600",
+      "previewImg": "https://i.postimg.cc/jqNVMC0J/IMG-6265-03-Zoe-li-yan-(1).jpg"
+    },
+    {
+      "id": "A006",
+      "name": "李炘明",
+      "fullName": "李炘明",
+      "slug": "/李炘明-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1AxXUbkZdr_rDyxoltBX1ppDniVpULOSS=w1600",
+      "previewImg": "https://i.postimg.cc/brgn9pqm/552576818-1292327122685677-3741488097588746083-n-li-xin-ming.jpg"
+    },
+    {
+      "id": "A007",
+      "name": "汪冠廷",
+      "fullName": "汪冠廷",
+      "slug": "/汪冠廷-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1u2OM6iPvgzfpiN7y0IWDEghxgMlePG_V=w1600",
+      "previewImg": "https://i.postimg.cc/Pr9tP0jz/DSC00054.jpg"
+    },
+    {
+      "id": "A008",
+      "name": "林于哲",
+      "fullName": "林于哲",
+      "slug": "/林于哲-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1PPsbsWxjLByvcQsJ_dysohX6usPp44KU=w1600",
+      "previewImg": "https://i.postimg.cc/k5c3Fpkf/DSC00061.jpg"
+    },
+    {
+      "id": "A009",
+      "name": "張大仁",
+      "fullName": "張大仁",
+      "slug": "/張大仁-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1LajvLcSgk76Fs-j4Kfc6TtEWrFQ7F2uz=w1600",
+      "previewImg": "https://i.postimg.cc/dtC5MSJ2/DSC09990.jpg"
+    },
+    {
+      "id": "A010",
+      "name": "莊品彥",
+      "fullName": "莊品彥",
+      "slug": "/莊品彥",
+      "portrait": "https://lh3.googleusercontent.com/d/11NZdCdiMy2D8woUdQB1oxV6wSTeUSAbv=w1600",
+      "previewImg": "https://i.postimg.cc/T1HTj45F/DSC00051.jpg"
+    },
+    {
+      "id": "A011",
+      "name": "許哲維",
+      "fullName": "許哲維",
+      "slug": "/shuzhewei",
+      "portrait": "https://lh3.googleusercontent.com/d/1_uE9qNVz4b4MtCxXnkBD8OTVsGyNvmfk=w1600",
+      "previewImg": "https://i.postimg.cc/2jM0KfNx/DSC09988.jpg"
+    },
+    {
+      "id": "A012",
+      "name": "郭芷伶",
+      "fullName": "郭芷伶",
+      "slug": "/郭芷伶-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1BoHu1bw4SSSQF6WCf2GnfCH6Uq-A3MAj=w1600",
+      "previewImg": "https://i.postimg.cc/LXzLhj7w/IMG-5845-ling-(1).jpg"
+    },
+    {
+      "id": "A013",
+      "name": "郭品彤",
+      "fullName": "郭品彤",
+      "slug": "/郭品彤-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1RqIICsBIzWXLi5IfYJ09M_IDEHtzQlY1=w1600",
+      "previewImg": "https://i.postimg.cc/GtdGZzK6/DSC00025.jpg"
+    },
+    {
+      "id": "A014",
+      "name": "陳羿叡",
+      "fullName": "陳羿叡",
+      "slug": "/陳羿叡-1",
+      "portrait": "https://lh3.googleusercontent.com/d/15dV2Vn1Z7nFZ6bNsuztPSG_cGGMNQa0_=w1600",
+      "previewImg": "https://i.postimg.cc/J0xX5MRP/chen-yi-rui-zai-sen-lin-shen-chu-man-bu-you-cai-hua-bu-mu-ban-20x20cm-2024-yijui-chen-(1).jpg"
+    },
+    {
+      "id": "A015",
+      "name": "彭于芹",
+      "fullName": "彭于芹",
+      "slug": "/彭于芹-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1NOYpK2BDPUcr7c7Pt6cmZkVt480jfUgG=w1600",
+      "previewImg": "https://i.postimg.cc/hvdvZn8M/DSC00176.jpg"
+    },
+    {
+      "id": "A016",
+      "name": "曾崧耘",
+      "fullName": "曾崧耘",
+      "slug": "/曾崧耘-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1s3kaGbiYgFU_sv3nOKDnpiCBSYZ4LovH=w1600",
+      "previewImg": "https://i.postimg.cc/gcQgTPbv/DSC00178.jpg"
+    },
+    {
+      "id": "A017",
+      "name": "馮鈺茵",
+      "fullName": "馮鈺茵",
+      "slug": "/馮鈺茵-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1DrHlh1V6RIuMJXK3PSweCbrjnYxEM_vf=w1600",
+      "previewImg": "https://i.postimg.cc/5N00HwFj/DSC00044.jpg"
+    },
+    {
+      "id": "A018",
+      "name": "黃柏霖",
+      "fullName": "黃柏霖",
+      "slug": "/黃柏霖",
+      "portrait": "https://lh3.googleusercontent.com/d/1d8J1nF5ftvoeju3DLkdGWdOfF5b4gfd1=w1600",
+      "previewImg": "https://i.postimg.cc/Hxm6kWnb/DSC00045.jpg"
+    },
+    {
+      "id": "A019",
+      "name": "黃志翔",
+      "fullName": "黃志翔",
+      "slug": "/黃志翔-1",
+      "portrait": "https://lh3.googleusercontent.com/d/11ZHyF62hcqZOitJQ9wvc8OVaMUQi_NzW=w1600",
+      "previewImg": "https://i.postimg.cc/X7vydrzk/2025-27x35cm-huang-zhi-xiang.jpg"
+    },
+    {
+      "id": "A020",
+      "name": "黃思喆",
+      "fullName": "黃思喆",
+      "slug": "/黃思喆-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1CFg7SIIUnilbMvHUEmHEjB54NJV2Rmva=w1600",
+      "previewImg": "https://i.postimg.cc/XqCq1WKL/DSC00058.jpg"
+    },
+    {
+      "id": "A021",
+      "name": "黃歆蓓",
+      "fullName": "黃歆蓓",
+      "slug": "/黃歆蓓-1",
+      "portrait": "https://lh3.googleusercontent.com/d/122g5cfDmnwAax9pY_75i7ZdHL0VZExb0=w1600",
+      "previewImg": "https://i.postimg.cc/63HCxBGY/DSC00174.jpg"
+    },
+    {
+      "id": "A022",
+      "name": "蔡汶澄",
+      "fullName": "蔡汶澄",
+      "slug": "/蔡汶澄-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1MwNPh-91dhpfkyc8ysOYO41LIMI6jCzN=w1600",
+      "previewImg": "https://i.postimg.cc/9QqbPwqm/DSC00047.jpg"
+    },
+    {
+      "id": "A023",
+      "name": "蔡昱奇",
+      "fullName": "蔡昱奇",
+      "slug": "/蔡昱奇-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1uKv_G5FJz_UvHS1keln28352ysFqU7Li=w1600",
+      "previewImg": "https://i.postimg.cc/jSLP0D65/DSC00043-2.jpg"
+    },
+    {
+      "id": "A024",
+      "name": "駱宜羚",
+      "fullName": "駱宜羚",
+      "slug": "/駱宜羚-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1_tvvSkelDqBXdpaYnIHwgrGUj0HgQno_=w1600",
+      "previewImg": "https://i.postimg.cc/HnKC88FR/DSC00056.jpg"
+    },
+    {
+      "id": "A025",
+      "name": "嚴鈴",
+      "fullName": "嚴鈴",
+      "slug": "/嚴鈴",
+      "portrait": "https://lh3.googleusercontent.com/d/1WoZfOmoByG8hXyw4aqyif-oDZ20MEaUR=w1600",
+      "previewImg": "https://i.postimg.cc/d1RS2kpH/DSC00041-2.jpg"
+    },
+    {
+      "id": "A026",
+      "name": "陳皇佑",
+      "fullName": "陳皇佑",
+      "slug": "/陳皇佑",
+      "portrait": "https://lh3.googleusercontent.com/d/1JIrhAsPAS7aH4OyPI6PsTVXCbQwBtsc3=w1600",
+      "previewImg": "https://i.postimg.cc/WzL0R6FT/8.jpg"
+    },
+    {
+      "id": "A027",
+      "name": "陳在寧",
+      "fullName": "陳在寧",
+      "slug": "/陳在寧",
+      "portrait": "https://lh3.googleusercontent.com/d/1zcHqEwIt7AFkXkefIgIMYTeHRfuUrYjy=w1600",
+      "previewImg": "https://i.postimg.cc/k5NF2YfL/DSC02273.jpg"
+    },
+    {
+      "id": "A029",
+      "name": "陳玠佑",
+      "fullName": "陳玠佑",
+      "slug": "/陳玠佑",
+      "portrait": "https://lh3.googleusercontent.com/d/1W_9G7PTyNNEudBl0sRRmx7rlH3ULHnQZ=w1600",
+      "previewImg": "https://lh3.googleusercontent.com/d/1W_9G7PTyNNEudBl0sRRmx7rlH3ULHnQZ=w1600"
+    }
+  ]
+}

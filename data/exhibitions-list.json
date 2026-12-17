@@ -1,0 +1,54 @@
+{
+  "type": "exhibitions_list",
+  "items": [
+    {
+      "id": "EX2025-10",
+      "status": "過往",
+      "title": "鄰居湊熱鬧",
+      "dateDisplay": "2025.10.13 - 2025.11.21",
+      "poster": "https://lh3.googleusercontent.com/d/1HU_PdYEFu-KZ2nP0Gj7zuqKCu6XBiF7R=w1600"
+    },
+    {
+      "id": "EX2025-12",
+      "status": "過往",
+      "title": "力量圖",
+      "dateDisplay": "2025.12.8 - 2026.1.16",
+      "poster": "https://lh3.googleusercontent.com/d/1AcUlOyyBuvk1cBuEeLsAGXkZmRBGokRc=w1600"
+    },
+    {
+      "id": "EX2026-03",
+      "status": "過往",
+      "title": "碎形記",
+      "dateDisplay": "2026.3.2 - 2026.4.10",
+      "poster": "https://lh3.googleusercontent.com/d/1aUfVAqJMHilIJarwf8lIhxv04ZUKhfcm=w1600"
+    },
+    {
+      "id": "EX2026-04",
+      "status": "過往",
+      "title": "尼個咩黎",
+      "dateDisplay": "2026.4.20 - 2026.5.29",
+      "poster": "https://lh3.googleusercontent.com/d/1xm0NRoDCBs85U_-eHvaaC0YKuyit1nq6=w1600"
+    },
+    {
+      "id": "EX2026-07",
+      "status": "過往",
+      "title": "對視的畫面",
+      "dateDisplay": "2026.7.6 - 2026.7.31",
+      "poster": "https://lh3.googleusercontent.com/d/1rZZfClCmVl4ea6KJrqTb7933DBz-orxi=w1600"
+    },
+    {
+      "id": "EX2026-09",
+      "status": "過往",
+      "title": "普通普通",
+      "dateDisplay": "2026.9.14 - 2026.10.23",
+      "poster": "https://lh3.googleusercontent.com/d/16yWlnx0bdFVUbGF3grHDr_5xhHmNxNFf=w1600"
+    },
+    {
+      "id": "EX2026-12-2",
+      "status": "展出中",
+      "title": "禮物 / Present",
+      "dateDisplay": "2026.12.14 - 2027.1.22",
+      "poster": "https://lh3.googleusercontent.com/d/1oE-6E3bJpr01mz2Q1ghJjpWNS2XdBlz3=w1600"
+    }
+  ]
+}

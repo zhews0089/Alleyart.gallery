@@ -1,0 +1,42 @@
+name: Sync Gallery Data from Google Sheets
+
+on:
+  # 每 2 小時自動從 Google Apps Script 同步最新試算表資料為靜態 JSON
+  schedule:
+    - cron: '0 */2 * * *'
+  # 允許在 GitHub Actions 頁面手動按一顆按鈕「Run workflow」立即同步
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-gallery-data
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch gallery data into static JSON files
+        run: node scripts/sync-data.mjs
+
+      - name: Commit and push updated data
+        run: |
+          if [ -z "$(git status --porcelain data/)" ]; then
+            echo "No data changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git commit -m "chore(data): sync gallery data from Google Sheets"
+          git push

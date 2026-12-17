@@ -1,0 +1,58 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A010",
+    "name": "莊品彥",
+    "coreName": "莊品彥",
+    "slug": "/莊品彥",
+    "portrait": "https://lh3.googleusercontent.com/d/11NZdCdiMy2D8woUdQB1oxV6wSTeUSAbv=w1600",
+    "bio1": "2001年生，高雄人\n喜歡簡單的黑灰白，喜歡沉沉的色彩，那彷彿是一種記憶的狀態。\n喜歡平面繪畫，題材多與植物有關\n創作領域包含繪畫以及珠繡",
+    "bio2": "",
+    "education": [
+      "2023 國立臺灣藝術大學美術學系"
+    ],
+    "soloExh": [],
+    "groupExh": [
+      "2024「Book能！My Shelf」，唐青古物商行地下書室，台北",
+      "2024「距離 愛」，元山・美學 愛二館，基隆",
+      "2024「EON湧」，基隆美術館，基隆",
+      "2023「千萬別說對不起」",
+      "2023「亞洲插畫」，高雄承億酒店，高雄",
+      "2023「現在與永遠」",
+      "2023「HANG-OUT-BOOK」",
+      "2023「SUPERFICIAL畢業展」，新北市藝文中心/第二展覽室，新北",
+      "2021「那狗」聯展，臺藝大二校區美術學院大工坊，新北"
+    ],
+    "awards": [],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0084",
+      "artist": "莊品彥",
+      "title": "Stigmata",
+      "image": "https://lh3.googleusercontent.com/d/1d6qvE5-53ZSbc9BWDDPf6DY5lfmBlMl9=w1600",
+      "medium": "粗布、水干、色鉛筆",
+      "dimensions": "41 公分 × 27 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0085",
+      "artist": "莊品彥",
+      "title": "Stigmata",
+      "image": "https://lh3.googleusercontent.com/d/1wOZKxZXRw_o2CmgcgZJO-e0Vqra3kcCZ=w1600",
+      "medium": "粗布、水干",
+      "dimensions": "41 公分 × 27 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0119",
+      "artist": "莊品彥",
+      "title": "An Apple a Day",
+      "image": "https://lh3.googleusercontent.com/d/1HmoVEjAc_ZkmhQ8rHeLwO608N-wvkwzm=w1600",
+      "medium": "布、色鉛筆、顏料、珠子",
+      "dimensions": "12 x 23 cm",
+      "year": "2026"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "type": "exhibition",
+  "exhibition": {
+    "id": "EX2026-07",
+    "status": "過往",
+    "title": "對視的畫面",
+    "dateDisplay": "2026.7.6 - 2026.7.31",
+    "poster": "https://lh3.googleusercontent.com/d/1rZZfClCmVl4ea6KJrqTb7933DBz-orxi=w1600",
+    "artistsText": "黃思喆、陳皇佑",
+    "statement": "巷藝術即將帶來黃思喆與陳皇佑的雙人畫展，\n\n黃思喆與陳皇佑兩人畫圖的羈絆，在高中時牽起。他們以寫生學習藝術，也透過寫生與藝術史的大師對話。在經過大學、研究所和出社會後的探索之後，兩人的繪畫創作之旅重新出發，他們的雙眼逐漸看向不同的方向，卻仍在創作的核心中頻頻相交。\n\n在這次展出的作品中，黃思喆捨棄了傳統的筆觸，選擇以「噴繪」作為建立距離感與影像感的核心媒介，讓影像輕薄地降落在畫布上，與畫布材質之「重」產生衝突。思喆的作品，如在充滿懸念的電影場景中，省思著記憶、日常生活及過往，也以此重探影像的力量，成為其繪畫創作的軸心之一。 \n\n陳皇佑的作品專注於「觀看」本身的純粹喜悅與光學體驗。他敏銳地捕捉生活中的視覺殘像、失焦的模糊感，以及光線在不同介質上的折射，並將這些轉瞬即逝的現象，凝結為畫布上的具體造型。他運用溫暖且陰柔的色調，以寬大的筆觸精準捕捉了雨點、水花與霧氣般的介質，並呈現出微微的光線折射，畫風既輕快又細膩 。\n\n當向外敞開的日常之窗，遇上向內凝視的記憶之鏡。這兩雙曾一同望向風景的眼睛，如今在展場中彼此對視，邀請我們毫無壓力地走入畫布的空間裡，重新發現那些比光線更輕、比記憶更深的片刻。"
+  },
+  "artists": [
+    {
+      "id": "A020",
+      "name": "黃思喆",
+      "coreName": "黃思喆",
+      "slug": "/黃思喆-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1CFg7SIIUnilbMvHUEmHEjB54NJV2Rmva=w1600"
+    },
+    {
+      "id": "A026",
+      "name": "陳皇佑",
+      "coreName": "陳皇佑",
+      "slug": "/陳皇佑",
+      "portrait": "https://lh3.googleusercontent.com/d/1JIrhAsPAS7aH4OyPI6PsTVXCbQwBtsc3=w1600"
+    }
+  ],
+  "media": [
+    {
+      "id": "MED-0074",
+      "image": "https://lh3.googleusercontent.com/d/1FoKmhI9n9rnVYc-p3jYfy6KyCq-Xdky-=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0075",
+      "image": "https://lh3.googleusercontent.com/d/1Dzc1KE_DQ8dplWMXjBVCw-CfN18s_SMW=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0076",
+      "image": "https://lh3.googleusercontent.com/d/1NVwgIOiS88PLR2-NnaT5AvRSWTphn7t6=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0077",
+      "image": "https://lh3.googleusercontent.com/d/1DwQMI80GqAY_Bl0toLgPFBsvHSZEDghU=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0078",
+      "image": "https://lh3.googleusercontent.com/d/1RSt9tIvCfF80RlAasTSdo1NuQ8IZrxCx=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0079",
+      "image": "https://lh3.googleusercontent.com/d/1SRGXU7imU3zwgAN2XmBn8U7LIS0NQjL3=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0080",
+      "image": "https://lh3.googleusercontent.com/d/1N2LOmdtrxkz2uA1nc-sP9qB9zvnAr5sS=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0081",
+      "image": "https://lh3.googleusercontent.com/d/1DS0g5wi_oDbviiSPqhTs5Xr4ZsGMjsJZ=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0082",
+      "image": "https://lh3.googleusercontent.com/d/1-jkXI8sgpDegw_MtRhiy1URSOGdaTecx=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0083",
+      "image": "https://lh3.googleusercontent.com/d/1YBaSF0zRdwDm9AxUJ1Acc8NYLVt_lQ_S=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0084",
+      "image": "https://lh3.googleusercontent.com/d/1TxOqWyOYynecY-etiz-8jq9mUeLEY1UW=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0085",
+      "image": "https://lh3.googleusercontent.com/d/1sfV785lbyCm7xxX_aZHqIUxGz4JCVwbJ=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0086",
+      "image": "https://lh3.googleusercontent.com/d/1HLkdwO-G1-hQSa1eY_zwIkBJXabx91mN=w1600",
+      "caption": ""
+    }
+  ]
+}

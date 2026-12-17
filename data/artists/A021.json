@@ -1,0 +1,51 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A021",
+    "name": "黃歆蓓",
+    "coreName": "黃歆蓓",
+    "slug": "/黃歆蓓-1",
+    "portrait": "https://lh3.googleusercontent.com/d/122g5cfDmnwAax9pY_75i7ZdHL0VZExb0=w1600",
+    "bio1": "我來自臺師大美術系，喜歡利用版畫為媒材創作出豐富的異想世界，用單版複刻不斷堆疊，創造出彩虹般的魔幻世界。本次作品為參加國家美術館中華民國版印年畫比賽的獲獎作品，2025佳作，<馬上快樂島>，<2024入選，<虹蛇蛻變繁花簇，乙巳臺灣好運來>，希望藉由這兩件作品，讓觀眾感受到蛇年與馬年的快樂與祝福！",
+    "bio2": "",
+    "education": [
+      "2026 國立臺灣師範大學美術學系繪畫組"
+    ],
+    "soloExh": [],
+    "groupExh": [
+      "2025「上上四十」，嘉義市政府文化局文化藝廊，嘉義",
+      "2025「視域交融」，嘉義市政府文化局文化藝廊，嘉義",
+      "2024「屏東獎」特展，屏東美術館，2024",
+      "2024「臺北名古屋版畫交流展」，豐田市美術館，愛知",
+      "2024「嘉中百年」校友展，嘉義市文化局文化藝廊，嘉義"
+    ],
+    "awards": [
+      "中華民國版印年畫比賽佳作",
+      "屏東獎優選",
+      "廖修平版畫獎第三名",
+      "臺師大星辰獎",
+      "嘉義縣環境教育繪本第一名"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0102",
+      "artist": "黃歆蓓",
+      "title": "馬上快樂島",
+      "image": "https://lh3.googleusercontent.com/d/1gulFgL7XcGaisvOXPmWp9f_GS-zf2hM7=w1600",
+      "medium": "單版複刻版畫",
+      "dimensions": "52 公分 × 38 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0103",
+      "artist": "黃歆蓓",
+      "title": "虹蛇蛻變繁花簇，乙巳臺灣好運來",
+      "image": "https://lh3.googleusercontent.com/d/1AFX_9CD57oQPySM_Wh56J0V7uloyh-a6=w1600",
+      "medium": "單版複刻版畫",
+      "dimensions": "52 公分 × 38 公分",
+      "year": "2025"
+    }
+  ]
+}

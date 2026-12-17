@@ -1,6 +1,13 @@
 // 專文列表與全螢幕閱讀器：呼叫 ?type=articles，兩欄不等高卡片 + 安全 Markdown 解析
-import { fetchApi } from '../api.js';
-import { createLoadingState, createMessageState, el, replaceContent, sanitizeUrl } from '../dom.js';
+import { fetchApi, prefetchCommonData } from '../api.js';
+import {
+  createLoadingState,
+  createMessageState,
+  el,
+  replaceContent,
+  resizeImageUrl,
+  sanitizeUrl,
+} from '../dom.js';
 import { initLayout } from '../layout.js';
 import { openLightbox } from '../lightbox.js';
 import { renderMarkdown } from '../markdown.js';
@@ -161,7 +168,7 @@ function closeReader() {
 }
 
 function buildArticleCard(article) {
-  const coverUrl = sanitizeUrl(article.cover);
+  const coverUrl = resizeImageUrl(article.cover, 900);
   const category = article.category || '專文';
   const title = article.title || '未命名專文';
   const author = article.author || '';
@@ -176,6 +183,7 @@ function buildArticleCard(article) {
           src: coverUrl,
           alt: title,
           loading: 'lazy',
+          decoding: 'async',
         })
       )
     : null;
@@ -212,27 +220,35 @@ function buildArticleCard(article) {
   );
 }
 
+function renderArticlesPage(data) {
+  const items = Array.isArray(data && data.items) ? data.items : [];
+
+  if (items.length === 0) {
+    replaceContent(mainEl, createMessageState('目前尚無專文'));
+    return;
+  }
+
+  const header = el(
+    'header',
+    { className: 'page-header' },
+    el('p', { className: 'page-eyebrow' }, 'Articles'),
+    el('h1', { className: 'page-title' }, '專文')
+  );
+
+  const grid = el('div', { className: 'articles-masonry' }, items.map(buildArticleCard));
+  replaceContent(mainEl, el('div', { className: 'page-container' }, header, grid));
+}
+
 async function loadArticles(bypassCache = false) {
   replaceContent(mainEl, createLoadingState('載入專文列表中…'));
 
   try {
-    const data = await fetchApi({ type: 'articles' }, { bypassCache });
-    const items = Array.isArray(data && data.items) ? data.items : [];
-
-    if (items.length === 0) {
-      replaceContent(mainEl, createMessageState('目前尚無專文'));
-      return;
-    }
-
-    const header = el(
-      'header',
-      { className: 'page-header' },
-      el('p', { className: 'page-eyebrow' }, 'Articles'),
-      el('h1', { className: 'page-title' }, '專文')
+    const data = await fetchApi(
+      { type: 'articles' },
+      { bypassCache, onUpdate: renderArticlesPage }
     );
-
-    const grid = el('div', { className: 'articles-masonry' }, items.map(buildArticleCard));
-    replaceContent(mainEl, el('div', { className: 'page-container' }, header, grid));
+    renderArticlesPage(data);
+    prefetchCommonData('articles');
   } catch (err) {
     replaceContent(
       mainEl,

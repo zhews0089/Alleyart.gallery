@@ -1,0 +1,336 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A022",
+    "name": "蔡汶澄",
+    "coreName": "蔡汶澄",
+    "slug": "/蔡汶澄-1",
+    "portrait": "https://lh3.googleusercontent.com/d/1MwNPh-91dhpfkyc8ysOYO41LIMI6jCzN=w1600",
+    "bio1": "大家好我是蔡汶澄，創作的主要內容來自於生活的隨筆，也在作品中加入座標嘗試讓畫面閱讀更有趣味。我主要的創作媒材是原子筆、蠟筆以及麥克筆，我很喜歡多種媒材混合的呈現，也希望觀眾可以喜歡。",
+    "bio2": "",
+    "education": [
+      "2023國立臺灣師範大學美術系碩士班繪畫組",
+      "2023 國立臺灣師範大學美術系"
+    ],
+    "soloExh": [
+      "2025「普通普通」蔡汶澄個展，巷藝術，台北"
+    ],
+    "groupExh": [
+      "2025「鄰居湊熱鬧」，巷藝術，台北",
+      "2024「EON湧」，基隆美術館，基隆"
+    ],
+    "awards": [
+      "2025 桃源美展 攝影入選",
+      "2023 磺溪美展 油畫類入選"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0043",
+      "artist": "蔡汶澄",
+      "title": "向日葵田",
+      "image": "https://lh3.googleusercontent.com/d/1cHNgVvyX9cZ2iMkmaEFdEIKlvVjWPy3q=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "18CM*13CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0044",
+      "artist": "蔡汶澄",
+      "title": "好家裡久沒用過的粉紅色健身器材、黃色瑜珈墊和吸塵器",
+      "image": "https://lh3.googleusercontent.com/d/1zcMdosKo8b8EjiqYEwGn6CzObc4o_g1K=w1600",
+      "medium": "蠟筆",
+      "dimensions": "18CM*13CM",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0045",
+      "artist": "蔡汶澄",
+      "title": ":這球進我頭給你",
+      "image": "https://lh3.googleusercontent.com/d/1uuxaYgxkr91Bj55swIL0iTSMN6SkGR9P=w1600",
+      "medium": "蠟筆",
+      "dimensions": "18CM*13CM",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0046",
+      "artist": "蔡汶澄",
+      "title": "Call me if you get lost",
+      "image": "https://lh3.googleusercontent.com/d/1NcSpbFnmSgwHGAU4mqvR9wBnJOxc74Ya=w1600",
+      "medium": "蠟筆、鉛筆",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0047",
+      "artist": "蔡汶澄",
+      "title": "假日寫森之一",
+      "image": "https://lh3.googleusercontent.com/d/16e3ypV4Rmfknu1GnwXPSS0vtLesUVol0=w1600",
+      "medium": "蠟筆",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0048",
+      "artist": "蔡汶澄",
+      "title": "你剛剛有看到我的傘嗎?",
+      "image": "https://lh3.googleusercontent.com/d/1XUuA2ia-4YRmvulzQ70UYuvyHOrMOYP0=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0049",
+      "artist": "蔡汶澄",
+      "title": "星星墜落的地方",
+      "image": "https://lh3.googleusercontent.com/d/1F7JRfmJvswI47KTkn7bl2-f_0lvo16yt=w1600",
+      "medium": "蠟筆",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0050",
+      "artist": "蔡汶澄",
+      "title": "假日寫森之二",
+      "image": "https://lh3.googleusercontent.com/d/1jum-R34B3lFU4drhlm8Ml33d1SScaZMP=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0051",
+      "artist": "蔡汶澄",
+      "title": ":之前這裡好像有一盆花",
+      "image": "https://lh3.googleusercontent.com/d/18jGJULnD8yS4uImag2iTrmfyW6tXS_Rd=w1600",
+      "medium": "蠟筆",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0052",
+      "artist": "蔡汶澄",
+      "title": "地下球室",
+      "image": "https://lh3.googleusercontent.com/d/14NYXydGxqIJAddy5SkjJKWKttNPFc8bi=w1600",
+      "medium": "蠟筆",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0053",
+      "artist": "蔡汶澄",
+      "title": "一大一小",
+      "image": "https://lh3.googleusercontent.com/d/1ksDIxzN--Rl3UL-G4sXB5uopFBhrgpEL=w1600",
+      "medium": "蠟筆",
+      "dimensions": "18CM*13CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0054",
+      "artist": "蔡汶澄",
+      "title": "出遠門",
+      "image": "https://lh3.googleusercontent.com/d/13pK-1nkUAcwEyPH2YXZivE-jGkV7mJIu=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0055",
+      "artist": "蔡汶澄",
+      "title": "小飯碗之一",
+      "image": "https://lh3.googleusercontent.com/d/1i90AZgqSRvJWNrbmD1CiwCQb_3W6AO3t=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "18CM*13CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0056",
+      "artist": "蔡汶澄",
+      "title": "小飯碗之二",
+      "image": "https://lh3.googleusercontent.com/d/1JUvxyrp4cu-tMJmsobRVyf9MboZ_cFLq=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "18CM*13CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0057",
+      "artist": "蔡汶澄",
+      "title": "小飯碗之三",
+      "image": "https://lh3.googleusercontent.com/d/1vccn6AIJxmKmhlZ2PB7LCXJJ4clzGF3p=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "18CM*13CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0058",
+      "artist": "蔡汶澄",
+      "title": "小飯碗之四",
+      "image": "https://lh3.googleusercontent.com/d/1JRWMbnXEwNP5MDV8yg_Yspme8e5nKwMu=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "18CM*13CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0059",
+      "artist": "蔡汶澄",
+      "title": "白花花",
+      "image": "https://lh3.googleusercontent.com/d/1LVOjYPEjuV6XkbOikctuM_TbJAseP8x5=w1600",
+      "medium": "蠟筆",
+      "dimensions": "18CM*25CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0060",
+      "artist": "蔡汶澄",
+      "title": ":沒事的，加油站就在前面",
+      "image": "https://lh3.googleusercontent.com/d/1El8gyFI0fpTwtQGX21DR2d3vQ8RoRCF_=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0061",
+      "artist": "蔡汶澄",
+      "title": "剛上高架橋的時候",
+      "image": "https://lh3.googleusercontent.com/d/1SspD_mr1MchNvdA8nk-fhQDPqDkzqhP9=w1600",
+      "medium": "蠟筆",
+      "dimensions": "18CM*25CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0062",
+      "artist": "蔡汶澄",
+      "title": "浴室之一",
+      "image": "https://lh3.googleusercontent.com/d/1yJPHpFvQYDW0zhjUegmld-y9crQRSdxB=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "18CM*13CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0063",
+      "artist": "蔡汶澄",
+      "title": "小茶杯",
+      "image": "https://lh3.googleusercontent.com/d/1rRzM9C5ny7CWGaF7adL0-vS8GM4ubVfu=w1600",
+      "medium": "蠟筆",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0064",
+      "artist": "蔡汶澄",
+      "title": "浴室之二",
+      "image": "https://lh3.googleusercontent.com/d/1GbxggBMQS3NL-a76gKkfKr7XI3vawF5i=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0065",
+      "artist": "蔡汶澄",
+      "title": "不確定是傍晚或清晨",
+      "image": "https://lh3.googleusercontent.com/d/1dBbuZDqdGbBIofccGPnU-RdfV_kGvPnn=w1600",
+      "medium": "蠟筆",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0066",
+      "artist": "蔡汶澄",
+      "title": "三角錐三姐弟",
+      "image": "https://lh3.googleusercontent.com/d/1RA9cvhZZvmHaf1MMCBS_guXfZK02AaTc=w1600",
+      "medium": "蠟筆",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0067",
+      "artist": "蔡汶澄",
+      "title": "小春天",
+      "image": "https://lh3.googleusercontent.com/d/1xT8mlnbZ1KKIXtYr03gvLw4MS50vI9ay=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0068",
+      "artist": "蔡汶澄",
+      "title": "winter sweet",
+      "image": "https://lh3.googleusercontent.com/d/1d1746KniC2mLPHB9eKIS-6GGCBLlhUEc=w1600",
+      "medium": "蠟筆",
+      "dimensions": "18CM*13CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0069",
+      "artist": "蔡汶澄",
+      "title": "保養皮膚的洗臉的潤髮的洗頭髮的洗身體的",
+      "image": "https://lh3.googleusercontent.com/d/19VQTivJT5i5FSoidUDHQ1Gt3ZQwUpZvv=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "13CM*18CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0070",
+      "artist": "蔡汶澄",
+      "title": ":醬油沒了，記得幫我買",
+      "image": "https://lh3.googleusercontent.com/d/1Mgo0LagYABJ6DZh-L9BE7Hqx2LQyA03h=w1600",
+      "medium": "蠟筆、油粉彩",
+      "dimensions": "18CM*25CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0071",
+      "artist": "蔡汶澄",
+      "title": "black bird",
+      "image": "https://lh3.googleusercontent.com/d/1IrtOxlerw-JSSuR_PMRRI2vWk05Wooo-=w1600",
+      "medium": "蠟筆",
+      "dimensions": "19.5CM*54CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0072",
+      "artist": "蔡汶澄",
+      "title": "玻璃杯",
+      "image": "https://lh3.googleusercontent.com/d/11viQOwSOZUlGHB5MjqJmIc78NEsc41ds=w1600",
+      "medium": "蠟筆",
+      "dimensions": "18CM*25CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0073",
+      "artist": "蔡汶澄",
+      "title": "靠窗的那一側",
+      "image": "https://lh3.googleusercontent.com/d/1oPEG_nik3eCVvsoqDi219MqdGNPJG52N=w1600",
+      "medium": "蠟筆",
+      "dimensions": "18CM*25CM",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0104",
+      "artist": "蔡汶澄",
+      "title": "懸掛的吊燈",
+      "image": "https://lh3.googleusercontent.com/d/1U7ZxKf4xSZh9m-hj94488eVNuxz8icBs=w1600",
+      "medium": "炭筆、原子筆",
+      "dimensions": "19 公分 × 13 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0105",
+      "artist": "蔡汶澄",
+      "title": "盆栽1號",
+      "image": "https://lh3.googleusercontent.com/d/1khOcdW2upl78JBVo3_TuabG8K3nLY1OS=w1600",
+      "medium": "代針筆、蠟筆",
+      "dimensions": "19 公分 × 13 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0121",
+      "artist": "蔡汶澄",
+      "title": "盒花",
+      "image": "https://lh3.googleusercontent.com/d/16yxAPHHlQKUGoOOGmSk2uuF6GDWWg9cJ=w1600",
+      "medium": "蠟筆、油粉彩、壓克力、木框",
+      "dimensions": "29.7 x 21 cm",
+      "year": "2026"
+    }
+  ]
+}

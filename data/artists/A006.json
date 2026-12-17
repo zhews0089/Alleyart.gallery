@@ -1,0 +1,35 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A006",
+    "name": "李炘明",
+    "coreName": "李炘明",
+    "slug": "/李炘明-1",
+    "portrait": "https://lh3.googleusercontent.com/d/1AxXUbkZdr_rDyxoltBX1ppDniVpULOSS=w1600",
+    "bio1": "光頭",
+    "bio2": "",
+    "education": [
+      "國立臺灣藝術大學美術系"
+    ],
+    "soloExh": [
+      "2023「=1」，元山美學，基隆",
+      "2018「室雅何需大，花香不在多」，海桐藝術中心，台北"
+    ],
+    "groupExh": [
+      "2025 「鄰居湊熱鬧」，巷藝術，台北"
+    ],
+    "awards": [],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0079",
+      "artist": "李炘明",
+      "title": "小房子",
+      "image": "https://lh3.googleusercontent.com/d/1G9F_Kge6WTErtnvKN0Up8aXBpodI1Z2d=w1600",
+      "medium": "紙、壓克力",
+      "dimensions": "56 公分 × 53 公分",
+      "year": "2025"
+    }
+  ]
+}

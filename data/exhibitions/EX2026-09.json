@@ -1,0 +1,108 @@
+{
+  "type": "exhibition",
+  "exhibition": {
+    "id": "EX2026-09",
+    "status": "過往",
+    "title": "普通普通",
+    "dateDisplay": "2026.9.14 - 2026.10.23",
+    "poster": "https://lh3.googleusercontent.com/d/16yWlnx0bdFVUbGF3grHDr_5xhHmNxNFf=w1600",
+    "artistsText": "蔡汶澄",
+    "statement": "在秋意漸濃的九月，巷藝術將帶來蔡汶澄的個展「普通普通」\n\n在普通的日常生活中，與普通的自己，是什麼激起「普通普通」的怦然心動？\n\n蔡汶澄的蠟筆作品以照片和日常生活為題材，兩者如表裡，一個指向了過去，一個指向當下，是汶澄獨特的繪畫寫照，如同他手執的蠟筆，牽起了小時候的繪畫經驗，重新將創作、記憶與身體連結，成為一種自然的創作途徑，捕捉汶澄這兩年在生活中觀察、創作中的思考，以及對家人的思緒。\n\n《剛上高架橋的時候》和《靠窗的那一側》描繪了汶澄搭乘夜間的巴士往返台北、新竹的夜景，引擎震動著車身隆隆作響，一旁，橘黃色的路燈快速地掠過，遠方的燈火則凝滯地流動，動靜之間，就像日常的流水帳在逐間累積之後，才開始在記憶中結晶。\n\n手寫的文字和座標的記號也出現在一些作品中，像是《:之前這裡好像有一盆花》、《你剛剛有看到我的傘嗎?》，座標與畫中留白的輪廓標示著印象中清晰無比，卻無從驗證的存在，或是，在《出遠門》中，數字則是回溯過往時光的入口。\n\n在這些寧靜的風景和有趣的註解中，也隨著時間的流逝，有些遺憾、消逝的氛圍悠悠地圍繞著汶澄的作品，事物的價值、存在的意義，都只在一念之間乍現。正因為描繪的這些僅是普通的事物，如普通的自己，讓這些獨一無二的時刻，因為細心的觀照，而顯得彌足珍貴。"
+  },
+  "artists": [
+    {
+      "id": "A022",
+      "name": "蔡汶澄",
+      "coreName": "蔡汶澄",
+      "slug": "/蔡汶澄-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1MwNPh-91dhpfkyc8ysOYO41LIMI6jCzN=w1600"
+    }
+  ],
+  "media": [
+    {
+      "id": "MED-0087",
+      "image": "https://lh3.googleusercontent.com/d/1V0_xSV6Kk4E29hySKdVQZngiavJLr2zf=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0088",
+      "image": "https://lh3.googleusercontent.com/d/1gYKLXyHtzdTSoqLo_JnoA-dr5Mosorfc=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0089",
+      "image": "https://lh3.googleusercontent.com/d/1JYs4-odkkVIgoh_60dDo0oloe2kJlDex=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0090",
+      "image": "https://lh3.googleusercontent.com/d/1QHJKuEm_tRJsB9dlr98RL7kfVOrW10Ty=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0091",
+      "image": "https://lh3.googleusercontent.com/d/1HXTIikLGHFUe9J5RzrYB-6paNM-hhd9h=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0092",
+      "image": "https://lh3.googleusercontent.com/d/1fvt7pPB0vc2p9PkpFL-GlZ3TfTevHCKQ=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0093",
+      "image": "https://lh3.googleusercontent.com/d/1tVeT_6GglSVb08BdtxunxTPCE8AME7g1=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0094",
+      "image": "https://lh3.googleusercontent.com/d/1LRDYSLZzfX5NzUnD5FBdAwcqklwVEY4b=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0095",
+      "image": "https://lh3.googleusercontent.com/d/1G-zMh8kSXVDdRDSg3Vu-0d3HG9mRc-eC=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0096",
+      "image": "https://lh3.googleusercontent.com/d/1dyHt0CIGENYq24WHBc69CGYck4e6XZDZ=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0097",
+      "image": "https://lh3.googleusercontent.com/d/1kGrxe-0nvzcCj3Uc8L_XN7ih4WXTWF-X=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0098",
+      "image": "https://lh3.googleusercontent.com/d/1_y5_vdY7lXs_PuSsqguO-gWfvNPycOXR=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0099",
+      "image": "https://lh3.googleusercontent.com/d/1NFQ2GCnozq2xlcVjjdC-ijjxRE78sKnO=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0100",
+      "image": "https://lh3.googleusercontent.com/d/1Ltla1a7o3-E1HoRfSQtV0kHpZ0NQ_CGi=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0101",
+      "image": "https://lh3.googleusercontent.com/d/1HIEstXFm7krxQ1H1XlMLRwljqscuCg3G=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0102",
+      "image": "https://lh3.googleusercontent.com/d/1H1d9wvAgE2IbXYoe9rVNI8Y8_Jj2e2HC=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0103",
+      "image": "https://lh3.googleusercontent.com/d/1hzOuyEQ8ZACdF98HKLovvaRvgXLauct2=w1600",
+      "caption": ""
+    }
+  ]
+}

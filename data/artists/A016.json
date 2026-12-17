@@ -1,0 +1,62 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A016",
+    "name": "曾崧耘",
+    "coreName": "曾崧耘",
+    "slug": "/曾崧耘-1",
+    "portrait": "https://lh3.googleusercontent.com/d/1s3kaGbiYgFU_sv3nOKDnpiCBSYZ4LovH=w1600",
+    "bio1": "我叫曾崧耘，現就讀於國立台灣師範大學美術系碩士班。我的作品以灰色系單色與抽象色塊為主要呈現方式，透過對空間的重組與留白，營造一種曖昧與不確定的視覺經驗，藉由去除人物與敘事，使畫面專注於空間的質感與心理感受，並在觀看的延遲中開啟觀者與作品之間的思考與對話。",
+    "bio2": "",
+    "education": [
+      "2024-國立臺灣師範大學美術系碩士班繪畫組",
+      "2024 國立臺灣藝術大學美術系"
+    ],
+    "soloExh": [
+      "2024「灰色頁面」曾崧耘創作個展，叢-Kewco Space，台北"
+    ],
+    "groupExh": [
+      "2025「視域交融」，嘉義市政府文化局文化藝廊，嘉義",
+      "2024「師大x同德女子大學國際交流展」，德群藝廊，台北",
+      "2024 「臺灣水彩專題精選系列-《山林篇》水彩大展」，臺北市藝文推廣處，台北",
+      "2023「靈魂對白」，板橋435藝文中心，新北",
+      "2022「赤潮聲｜浮浮」"
+    ],
+    "awards": [
+      "2025 台灣美術新貌獎入選",
+      "第26屆磺溪美展入選",
+      "2024 全國美展水彩類入選",
+      "2022 大墩美展入選"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0094",
+      "artist": "曾崧耘",
+      "title": "別過去",
+      "image": "https://lh3.googleusercontent.com/d/1bBvmtLgAkrmnV8WXYEypuruS7f-0TZFx=w1600",
+      "medium": "壓克力、木板",
+      "dimensions": "27 公分 × 22 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0095",
+      "artist": "曾崧耘",
+      "title": "默默",
+      "image": "https://lh3.googleusercontent.com/d/16pPMntfmnK-pkHtXT1ZaLoOss7meulEo=w1600",
+      "medium": "壓克力、木板",
+      "dimensions": "27 公分 × 22 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0114",
+      "artist": "曾崧耘",
+      "title": "spark",
+      "image": "https://lh3.googleusercontent.com/d/122RD-SAmUz87dimQtwXOQPcUitH8Oyyu=w1600",
+      "medium": "壓克力顏料、木板",
+      "dimensions": "27 x 22.5 cm",
+      "year": "2026"
+    }
+  ]
+}

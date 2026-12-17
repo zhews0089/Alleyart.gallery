@@ -1,0 +1,78 @@
+{
+  "type": "exhibition",
+  "exhibition": {
+    "id": "EX2026-03",
+    "status": "過往",
+    "title": "碎形記",
+    "dateDisplay": "2026.3.2 - 2026.4.10",
+    "poster": "https://lh3.googleusercontent.com/d/1aUfVAqJMHilIJarwf8lIhxv04ZUKhfcm=w1600",
+    "artistsText": "羅苡心",
+    "statement": "「我執著於蘋果，或許是因為在散落的日常碎片中，這是我唯一能握住的真實。」\n\n創作之前，我的想法並非來自於一個完整的畫面，而是散落在生活之中。在繪畫的過程中，它們如碎片般逐漸凝聚，從零散的狀態中，緩緩顯影成可見之景。我曾試圖望向遠方絢麗的風景，但感官總是不自覺地拉回到這顆平凡的果實上。\n\n這種執著並非出於對物件的偏愛，它更像是一種對「安全感」的依賴。當我拿起畫筆在作品上遊走時，每一道筆痕不只是為了捕捉感官，更意味著一次身體與感知的深度碰撞。在這樣看似受限的選擇裡，我反而能更純粹地實踐日常，挖掘那一絲非凡的氣息。\n\n我筆下的蘋果，往往不再以原先的模樣出現，而是從局部零碎的狀態滲入日常之中。經過外力的拉扯與內化的形變，它可能化作一段花落的時光、一抹遠方的綠意，或是一件寧靜的居家擺設。\n\n這種形變並非有意消除人們對事物的既有認知，而是通過再造的方式，進一步拓展意義本身。觀者或許會因為形體的消融而感受不到它具體的存在，但它從未消失，而是成為日常碎片的一部分，顯得真實又虛幻。\n\n繪畫對我來說，不只是面對生活的態度，更是重組日常的方式。這場展覽是我對這份「執著」的告白——在不斷重複的蘋果影像中，我試圖讓那些顯而易見卻難以發覺的片刻，從作品裡顯現出最誠實的樣態。"
+  },
+  "artists": [
+    {
+      "id": "A002",
+      "name": "羅苡心",
+      "coreName": "羅苡心",
+      "slug": "/羅苡心",
+      "portrait": "https://lh3.googleusercontent.com/d/1P_B6hwhj1i6bzBr3a4b3YqdsxrIFBtWl=w1600"
+    }
+  ],
+  "media": [
+    {
+      "id": "MED-0014",
+      "image": "https://lh3.googleusercontent.com/d/1Z6UILXT7Ell6ciqKcpFeVM9XyA0xjwzA=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0015",
+      "image": "https://lh3.googleusercontent.com/d/14Z6oV96tsYE9VreZzY3dg1Jukjf2Lvyg=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0016",
+      "image": "https://lh3.googleusercontent.com/d/1BsZQTQF12krhp8i5ufbBMxd6iO7UumF4=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0017",
+      "image": "https://lh3.googleusercontent.com/d/1ETVc7OjHs3eULu_552XbFVyJqEwRVRF7=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0018",
+      "image": "https://lh3.googleusercontent.com/d/1MFYR13tUdXZgfuNYWNpmKOjHfT_GzgKv=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0019",
+      "image": "https://lh3.googleusercontent.com/d/1OhBV89ikOcxOuD3H4l9ky8mHtN-tBjQj=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0020",
+      "image": "https://lh3.googleusercontent.com/d/1UhzC6tJFL7-dbL3U8VRl22fPzjOB2PIV=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0021",
+      "image": "https://lh3.googleusercontent.com/d/1-IeY9inwhjyt33Ec0FAPfgn5UBn0Pd59=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0022",
+      "image": "https://lh3.googleusercontent.com/d/1RL2yOnX2UBm9Uy6a1mz7u6tm8IpxKQ_N=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0023",
+      "image": "https://lh3.googleusercontent.com/d/1Jd0vakznwpbgjXw7fpc39avnHqolc4v3=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0024",
+      "image": "https://lh3.googleusercontent.com/d/1T_1qMuDgwNqXV78Y3Qx2WCnd1g_-eBLF=w1600",
+      "caption": ""
+    }
+  ]
+}

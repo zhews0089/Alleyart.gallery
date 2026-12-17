@@ -1,0 +1,113 @@
+{
+  "type": "exhibition",
+  "exhibition": {
+    "id": "EX2026-12-2",
+    "status": "展出中",
+    "title": "禮物 / Present",
+    "dateDisplay": "2026.12.14 - 2027.1.22",
+    "poster": "https://lh3.googleusercontent.com/d/1oE-6E3bJpr01mz2Q1ghJjpWNS2XdBlz3=w1600",
+    "artistsText": "羅苡心、李妍、張大仁、莊品彥、許哲維、郭芷伶、郭品彤、曾崧耘、黃柏霖、黃思喆、蔡汶澄、蔡昱奇、陳在寧、陳玠佑",
+    "statement": "什麼是禮物？\n巷藝術將帶來 14 位藝術家的聯展「禮物 / Present」。\n\n\n這檔展覽是巷藝術創辦以來的第一個年度回顧。我們邀請了 14 位曾參與過巷藝術展覽的藝術家，帶來他們展出後持續推進的新作。若將巷藝術比作一只「禮物盒」，裡頭裝載的不僅是作品，更是大家的信任與付出，共同塑造了這個空間的意義。\n\n\n這讓我們重新思考巷藝術的核心，也邀請藝術家由自身出發，探索對「禮物」的創意與發想：\n\n羅苡心與李妍從生活偶遇出發，如一塊歪歪扭扭，卻十分觸動內心的笑臉麵包；蔡昱奇關注城市中的堆積與代謝；郭品彤探尋風景的想像與意義——如同禮物不總隆重登場，往往在不經意的一瞥間浮現；黃柏霖則結合拾得的鏡框、松葉與畫中若隱若現的小雪人，留存帶著季節氣息的微光。\n\n有人重探情感、手感與內心嚮往，張大仁回應著對自然的情感與記憶；郭芷伶重新探索繪畫與創作的關係；莊品彥融合刺繡、繪畫與串珠，交織出細膩可觸的心意；許哲維以鋼彈模型的盒繪為靈感，試著捕捉嚮往之物的質地。\n\n也有人直面「禮物」本身的包裝、懸念與驚喜，曾崧耘延續空間與色塊語彙，描繪一只半開的禮物盒；蔡汶澄保留包裝概念，將象徵希望與溫暖的花火置於木框中，讓禮物與外盒永不分離；陳玠佑從「聖誕（蛋）」出發，邀請大家猜想裡頭裝著什麼；陳在寧端出一杯滿溢怪誕氣息的聖代，帶來出人意表的節慶趣味；黃思喆則帶來《你們最想要的東西》，邀你親臨現場確認這份禮物是否正是你「最想要的東西」。\n\n藝術家定心觀察與省思之處，是靈感的來源，也是祝福的對象。為了紀念、省思與表達，他們做出了「當下的回應」（Present）。這些作品凝聚了創作者的生活所見所思——禮物不僅是驚喜、祝福與餽贈，也是與人、事、物緊密相連的行動。\n\n我們也很感謝在社群上及實體展覽中支持我們的巷友們。有大家的參與，就像有了家家戶戶，才組成了這條巷子與社區，讓我們逐漸走出自己的道路。\n未來，巷藝術也會持續成長，繼續推介更多藝術家與作品給大家。"
+  },
+  "artists": [
+    {
+      "id": "A002",
+      "name": "羅苡心",
+      "coreName": "羅苡心",
+      "slug": "/羅苡心",
+      "portrait": "https://lh3.googleusercontent.com/d/1P_B6hwhj1i6bzBr3a4b3YqdsxrIFBtWl=w1600"
+    },
+    {
+      "id": "A005",
+      "name": "李妍",
+      "coreName": "李妍",
+      "slug": "/李妍",
+      "portrait": "https://lh3.googleusercontent.com/d/1gbdnCNn7fW3WBF3ZbFYgdtNaeCDnb0It=w1600"
+    },
+    {
+      "id": "A009",
+      "name": "張大仁",
+      "coreName": "張大仁",
+      "slug": "/張大仁-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1LajvLcSgk76Fs-j4Kfc6TtEWrFQ7F2uz=w1600"
+    },
+    {
+      "id": "A010",
+      "name": "莊品彥",
+      "coreName": "莊品彥",
+      "slug": "/莊品彥",
+      "portrait": "https://lh3.googleusercontent.com/d/11NZdCdiMy2D8woUdQB1oxV6wSTeUSAbv=w1600"
+    },
+    {
+      "id": "A011",
+      "name": "許哲維",
+      "coreName": "許哲維",
+      "slug": "/shuzhewei",
+      "portrait": "https://lh3.googleusercontent.com/d/1_uE9qNVz4b4MtCxXnkBD8OTVsGyNvmfk=w1600"
+    },
+    {
+      "id": "A012",
+      "name": "郭芷伶",
+      "coreName": "郭芷伶",
+      "slug": "/郭芷伶-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1BoHu1bw4SSSQF6WCf2GnfCH6Uq-A3MAj=w1600"
+    },
+    {
+      "id": "A013",
+      "name": "郭品彤",
+      "coreName": "郭品彤",
+      "slug": "/郭品彤-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1RqIICsBIzWXLi5IfYJ09M_IDEHtzQlY1=w1600"
+    },
+    {
+      "id": "A016",
+      "name": "曾崧耘",
+      "coreName": "曾崧耘",
+      "slug": "/曾崧耘-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1s3kaGbiYgFU_sv3nOKDnpiCBSYZ4LovH=w1600"
+    },
+    {
+      "id": "A018",
+      "name": "黃柏霖",
+      "coreName": "黃柏霖",
+      "slug": "/黃柏霖",
+      "portrait": "https://lh3.googleusercontent.com/d/1d8J1nF5ftvoeju3DLkdGWdOfF5b4gfd1=w1600"
+    },
+    {
+      "id": "A020",
+      "name": "黃思喆",
+      "coreName": "黃思喆",
+      "slug": "/黃思喆-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1CFg7SIIUnilbMvHUEmHEjB54NJV2Rmva=w1600"
+    },
+    {
+      "id": "A022",
+      "name": "蔡汶澄",
+      "coreName": "蔡汶澄",
+      "slug": "/蔡汶澄-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1MwNPh-91dhpfkyc8ysOYO41LIMI6jCzN=w1600"
+    },
+    {
+      "id": "A023",
+      "name": "蔡昱奇",
+      "coreName": "蔡昱奇",
+      "slug": "/蔡昱奇-1",
+      "portrait": "https://lh3.googleusercontent.com/d/1uKv_G5FJz_UvHS1keln28352ysFqU7Li=w1600"
+    },
+    {
+      "id": "A027",
+      "name": "陳在寧",
+      "coreName": "陳在寧",
+      "slug": "/陳在寧",
+      "portrait": "https://lh3.googleusercontent.com/d/1zcHqEwIt7AFkXkefIgIMYTeHRfuUrYjy=w1600"
+    },
+    {
+      "id": "A029",
+      "name": "陳玠佑",
+      "coreName": "陳玠佑",
+      "slug": "/陳玠佑",
+      "portrait": "https://lh3.googleusercontent.com/d/1W_9G7PTyNNEudBl0sRRmx7rlH3ULHnQZ=w1600"
+    }
+  ],
+  "media": []
+}

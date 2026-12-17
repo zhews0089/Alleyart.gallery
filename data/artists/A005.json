@@ -1,0 +1,43 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A005",
+    "name": "李妍",
+    "coreName": "李妍",
+    "slug": "/李妍",
+    "portrait": "https://lh3.googleusercontent.com/d/1gbdnCNn7fW3WBF3ZbFYgdtNaeCDnb0It=w1600",
+    "bio1": "李妍 2007年出生",
+    "bio2": "",
+    "education": [
+      "基隆高中美術班高三在學生"
+    ],
+    "soloExh": [
+      "「不好意思」板橋435藝文特區，新北"
+    ],
+    "groupExh": [
+      "2025 「又大又小」，基隆高中，基隆"
+    ],
+    "awards": [],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0078",
+      "artist": "李妍",
+      "title": "施工中請勿靠近",
+      "image": "https://lh3.googleusercontent.com/d/1ubmd35QLt7urvVrcOoxsggfLH_us12zU=w1600",
+      "medium": "壓克力顏料、畫布",
+      "dimensions": "27公分 × 22 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0112",
+      "artist": "李妍",
+      "title": "翻天覆地",
+      "image": "https://lh3.googleusercontent.com/d/1R1PAYCKRf_6hhY1fi4aiFV_kZUz3XghO=w1600",
+      "medium": "壓克力、彩色筆、紙",
+      "dimensions": "50 x 55 cm",
+      "year": "2026"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A009",
+    "name": "張大仁",
+    "coreName": "張大仁",
+    "slug": "/張大仁-1",
+    "portrait": "https://lh3.googleusercontent.com/d/1LajvLcSgk76Fs-j4Kfc6TtEWrFQ7F2uz=w1600",
+    "bio1": "研究聚焦於版印媒體、繪畫、空間裝置和藝術家的書，喜好探尋環境中細微而深邃的\n景象。近年亦有零星的文章書寫，記錄關於藝術的觀察與思考。",
+    "bio2": "",
+    "education": [
+      "2023- 國立臺北藝術大學美術創作研究所碩士班",
+      "2023 國立臺北藝術大學美術學系畢業"
+    ],
+    "soloExh": [
+      "2025「荒地 Fallow Ground」，新竹金變堂，新竹",
+      "2022「I just left …there you are」，新竹伴樓，新竹"
+    ],
+    "groupExh": [
+      "2024「百頁豆腐」，草字頭工作室，台北",
+      "2024「下雨的好日子」，元山．美學 正濱館，基隆",
+      "2024「EON湧」，基隆美術館，基隆",
+      "2024「版的 pān-toh」，岩筆模mbmore，台北",
+      "2024「Book能！My Shelf」，唐青古物商行地下書室，台北",
+      "2024「GPT4」，台藝大二校區美術學院展場，新北",
+      "2024「春季放工作室」",
+      "2023「圖底圖」，he＆she space，新北",
+      "2022「在前衛外圍的莘莘學子」，關渡美術館，台北",
+      "2022「Hangoutput」書展，北藝大美術系館，台北"
+    ],
+    "awards": [],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0083",
+      "artist": "張大仁",
+      "title": "夏末觸感",
+      "image": "https://lh3.googleusercontent.com/d/1LnU5M3jXBHbguAJJrmPDZXTSastVfrt9=w1600",
+      "medium": "壓克力顏料、畫布",
+      "dimensions": "36 公分 × 42 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0113",
+      "artist": "張大仁",
+      "title": "秋風裡的紋樣",
+      "image": "https://lh3.googleusercontent.com/d/1IQBRumJW7JSDRTbU7DfAuctfkwiKkU8B=w1600",
+      "medium": "水彩、粉彩、蛋彩於畫布",
+      "dimensions": "15 x 20 cm",
+      "year": "2026"
+    }
+  ]
+}

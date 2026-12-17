@@ -1,0 +1,44 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A008",
+    "name": "林于哲",
+    "coreName": "林于哲",
+    "slug": "/林于哲-1",
+    "portrait": "https://lh3.googleusercontent.com/d/1PPsbsWxjLByvcQsJ_dysohX6usPp44KU=w1600",
+    "bio1": "我是于哲，喜歡藝術，因為我覺得創作的時候讓我感到很虔誠，就像一個孩子一樣，不會去多想其他事情。我希望能持續創作，也希望能用不同的方式創作，希望觀賞的人能深深感受我的作品。",
+    "bio2": "",
+    "education": [
+      "2026 國立臺灣師範大學美術系",
+      "國立中央大學附屬中壢高級中學"
+    ],
+    "soloExh": [],
+    "groupExh": [
+      "2025「萬象‧泰納畫室師生聯展」，雙和藝廊，台北",
+      "2023 師生聯展",
+      "2023「萬象‧2023繪畫創作展」，郭木生文教美術中心，台北"
+    ],
+    "awards": [],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0081",
+      "artist": "林于哲",
+      "title": "宿舍哈尼風01",
+      "image": "https://lh3.googleusercontent.com/d/1fd1nkCo1H_0v5_gd9AjQbYdTAAET6Jfp=w1600",
+      "medium": "透明水彩、紙本",
+      "dimensions": "19 公分 × 26.5 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0082",
+      "artist": "林于哲",
+      "title": "宿舍哈尼風02",
+      "image": "https://i.postimg.cc/65kX9RrH/DSC00060.jpg",
+      "medium": "透明水彩、紙本、墨汁、胡粉",
+      "dimensions": "26.5 公分 × 37.5 公分",
+      "year": "2025"
+    }
+  ]
+}

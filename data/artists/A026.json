@@ -1,0 +1,126 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A026",
+    "name": "陳皇佑",
+    "coreName": "陳皇佑",
+    "slug": "/陳皇佑",
+    "portrait": "https://lh3.googleusercontent.com/d/1JIrhAsPAS7aH4OyPI6PsTVXCbQwBtsc3=w1600",
+    "bio1": "陳皇佑畢業於高師大美術系，善於捕捉日常及自然中微小的視覺切片 。他擅長表現媒材的物質性與直覺色彩，在其細膩的筆觸與肌理中 ，專注於轉化「觀看」本身獨特的光學體驗 。作品敏銳地捕捉都市中雨點、水花、失焦模糊與光線折射 ，在細致溫暖的色調中 ，為觀者開啟一扇敞開的日常與自然之窗 。",
+    "bio2": "",
+    "education": [
+      "2024 國立高雄師範大學美術學系"
+    ],
+    "soloExh": [],
+    "groupExh": [
+      "2024「第14屆全國美術展」，國立台灣美術館，台中",
+      "2024「第27屆南瀛獎」，新營文化中心，台南",
+      "2024「高師美術三十蹤跡-南方足跡」校友藝術家聯展，文化中心至真三館，高雄",
+      "2024「欣灣時代聯展」，欣灣時代大樓，高雄",
+      "2024「高師大美術系113級畢業展」，松菸二號倉庫，台北",
+      "2023「喧嘩與騷動」，107 Gallery，台中",
+      "2022「下一秒就成畫石」高師美術系111級系展，116藝文中心，高雄",
+      "2022 高雄藝博，駁二藝術特區P3倉庫，高雄",
+      "2021「滾動式修正」高師美術系110級系展，116藝文中心，高雄",
+      "2020「今晚，我想來點」高師美術系109級系展，116藝文中心，高雄",
+      "2020 第20屆新世紀潛力畫展，國泰金控大樓，台北",
+      "2020「區區」鳳新高中第24屆美術班畢業展，文化中心至真二館，高雄",
+      "2019 第19屆新世紀潛力畫展，國泰金控大樓，台北",
+      "2019「素描學派聯展」，文化中心至高館，高雄",
+      "2019「畫韻」三人聯展，鳳新高中藝境，高雄"
+    ],
+    "awards": [
+      "2024 第14屆全國美術展油畫類銅獎，台中",
+      "2024 第27屆南瀛獎入選，台南",
+      "2022 高師美術系111級系展油畫類佳作，高雄",
+      "2021 高師美術系110級系展油畫類第三名，高雄",
+      "2020 高師美術系109級系展系友會獎，高雄",
+      "2020 新世紀潛力畫展油畫類佳作，台北",
+      "2019 新世紀潛力畫展油畫類銅獎，台北"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0022",
+      "artist": "陳皇佑",
+      "title": "水行者",
+      "image": "https://lh3.googleusercontent.com/d/1WMQmbIOxUhmq9oi1nhxsJSCrmiCY_XIJ=w1600",
+      "medium": "油畫",
+      "dimensions": "27cm x 22cm",
+      "year": "2022"
+    },
+    {
+      "id": "ART-0023",
+      "artist": "陳皇佑",
+      "title": "水行者",
+      "image": "https://lh3.googleusercontent.com/d/1aYGDnrjNdwOFmIDozYaOlHGtBhKtgOKw=w1600",
+      "medium": "油畫",
+      "dimensions": "27cm x 22cm",
+      "year": "2022"
+    },
+    {
+      "id": "ART-0024",
+      "artist": "陳皇佑",
+      "title": "散光的靈光",
+      "image": "https://lh3.googleusercontent.com/d/1i43YD54la1CnpD3WmR3EJ082mPXifOjX=w1600",
+      "medium": "油畫",
+      "dimensions": "60cm x 60cm",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0025",
+      "artist": "陳皇佑",
+      "title": "散光的靈光",
+      "image": "https://lh3.googleusercontent.com/d/1nB2kiapBQThQC2Z3e6G_C9kpjSbtI4Q_=w1600",
+      "medium": "油畫",
+      "dimensions": "60cm x 60cm",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0026",
+      "artist": "陳皇佑",
+      "title": "散光的靈光",
+      "image": "https://lh3.googleusercontent.com/d/1-FAZYIJiSPw-jn8wyEZi9oA6l89hFgbN=w1600",
+      "medium": "油畫",
+      "dimensions": "60cm x 60cm",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0027",
+      "artist": "陳皇佑",
+      "title": "散光的靈光",
+      "image": "https://lh3.googleusercontent.com/d/12MbH_gsQwa4xKb6znX-91ZZV-l0UpEly=w1600",
+      "medium": "油畫",
+      "dimensions": "60cm x 60cm",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0028",
+      "artist": "陳皇佑",
+      "title": "Abyssum intueor",
+      "image": "https://lh3.googleusercontent.com/d/1zWYifpys42NFgSZyajhqJcrqNLuDAfv7=w1600",
+      "medium": "油畫",
+      "dimensions": "16.5cm x 21.7cm",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0029",
+      "artist": "陳皇佑",
+      "title": "昨日的光",
+      "image": "https://lh3.googleusercontent.com/d/1j_oaQ3bssOqKFhfQjStuvna0U6UBJXE7=w1600",
+      "medium": "油畫",
+      "dimensions": "60cm x 80cm",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0030",
+      "artist": "陳皇佑",
+      "title": "挪威的森林",
+      "image": "https://lh3.googleusercontent.com/d/1MgdCzGbwYEdTd6O8VK67r8j8DO39MTO1=w1600",
+      "medium": "油畫",
+      "dimensions": "24cm x 35cm",
+      "year": "2025"
+    }
+  ]
+}

@@ -38,6 +38,24 @@ export function el(tag, attrs = {}, ...children) {
     }
   }
 
+  if (tag === 'img') {
+    if (!node.getAttribute('referrerpolicy')) {
+      node.setAttribute('referrerpolicy', 'no-referrer');
+    }
+    // 若 Google 雲端縮圖網址偶發載入失敗，自動退回原圖 (=w1600) 重試一次
+    node.addEventListener('error', () => {
+      const src = node.getAttribute('src') || '';
+      if (
+        !node.dataset.fallbackTried &&
+        /^https:\/\/lh3\.googleusercontent\.com\/d\/.+=[ws]\d+/i.test(src) &&
+        !/=w1600$/i.test(src)
+      ) {
+        node.dataset.fallbackTried = '1';
+        node.setAttribute('src', src.replace(/=[ws]\d+(?:-[^&#?]*)?$/i, '=w1600'));
+      }
+    });
+  }
+
   appendChildren(node, children);
   return node;
 }
@@ -74,6 +92,29 @@ export function sanitizeUrl(rawUrl) {
     return trimmed;
   }
   return '';
+}
+
+/**
+ * 針對 Google 雲端圖片連結（lh3.googleusercontent.com）動態套用最適寬度縮圖，
+ * 避免小頭像與縮圖下載 w1600 大圖；非 Google 雲端連結則原樣回傳。
+ * @param {string} rawUrl
+ * @param {number} [maxWidth=800]
+ * @returns {string}
+ */
+export function resizeImageUrl(rawUrl, maxWidth = 800) {
+  const url = sanitizeUrl(rawUrl);
+  if (!url) return '';
+  if (!/^https:\/\/lh3\.googleusercontent\.com\/d\//i.test(url)) {
+    return url;
+  }
+  const width = Math.max(100, Math.min(2000, Math.round(Number(maxWidth) || 800)));
+  if (/=[ws]\d+(?:-[^&#?]*)?$/i.test(url)) {
+    return url.replace(/=[ws]\d+(?:-[^&#?]*)?$/i, `=w${width}`);
+  }
+  if (url.includes('=')) {
+    return url;
+  }
+  return `${url}=w${width}`;
 }
 
 /**

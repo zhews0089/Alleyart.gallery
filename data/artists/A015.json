@@ -1,0 +1,42 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A015",
+    "name": "彭于芹",
+    "coreName": "彭于芹",
+    "slug": "/彭于芹-1",
+    "portrait": "https://lh3.googleusercontent.com/d/1NOYpK2BDPUcr7c7Pt6cmZkVt480jfUgG=w1600",
+    "bio1": "可以叫我yq，23歲的目前努力用燈光設計自由接案，偶爾拍點照片，最喜歡的作品是獵人，最近最重要的事是把身體養好、睡好、吃好 ( 都好難 ) 。",
+    "bio2": "",
+    "education": [
+      "2024 國立臺灣藝術大學美術學系日間學士"
+    ],
+    "soloExh": [],
+    "groupExh": [
+      "2025 「Ten Out of Ten」，起居蟹hermit，台北",
+      "2024 「Couple of Marriage and Escape」",
+      "2024 「赤潮聲｜浮浮」，台藝大北區藝術聚落、美術大樓，新北，臺灣",
+      "2023 「Floating Day-Fly ^-^BB Plan」，唯藝術展覽空間，台北",
+      "2023 「Souls Dialogues」",
+      "2022「現在與永遠」，台北國際藝術村，台北",
+      "2022 「Parallel Paradise」，新北"
+    ],
+    "awards": [
+      "2023 台北市關渡宮大專西畫新秀獎比賽 入選",
+      "2023 國立臺灣藝術大學 美術學系 112 師生美展 多媒體材類 入選",
+      "2025 台北市關渡宮大專西畫新秀獎比賽 佳作"
+    ],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0093",
+      "artist": "彭于芹",
+      "title": "機會",
+      "image": "https://lh3.googleusercontent.com/d/1zTmyYfXBygyzw3MdOSx-iYe05br7Ea41=w1600",
+      "medium": "油彩、畫布",
+      "dimensions": "35 公分 × 27 公分",
+      "year": "2024"
+    }
+  ]
+}

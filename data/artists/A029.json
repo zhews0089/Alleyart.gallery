@@ -1,0 +1,31 @@
+{
+  "type": "artist",
+  "artist": {
+    "id": "A029",
+    "name": "陳玠佑",
+    "coreName": "陳玠佑",
+    "slug": "/陳玠佑",
+    "portrait": "https://lh3.googleusercontent.com/d/1W_9G7PTyNNEudBl0sRRmx7rlH3ULHnQZ=w1600",
+    "bio1": "",
+    "bio2": "",
+    "education": [
+      "2024- 國立臺北藝術大學美術創作研究所 碩士班",
+      "2024 國立臺灣師範大學美術學系 繪畫組"
+    ],
+    "soloExh": [],
+    "groupExh": [],
+    "awards": [],
+    "residency": []
+  },
+  "artworks": [
+    {
+      "id": "ART-0122",
+      "artist": "陳玠佑",
+      "title": "容器",
+      "image": "https://lh3.googleusercontent.com/d/1RSSNnBj0aX9JmKnCluNiFVEm5triDPBA=w1600",
+      "medium": "油彩、畫布",
+      "dimensions": "15 x 20 cm",
+      "year": "2026"
+    }
+  ]
+}

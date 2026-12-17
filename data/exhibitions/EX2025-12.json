@@ -1,0 +1,268 @@
+{
+  "type": "exhibition",
+  "exhibition": {
+    "id": "EX2025-12",
+    "status": "過往",
+    "title": "力量圖",
+    "dateDisplay": "2025.12.8 - 2026.1.16",
+    "poster": "https://lh3.googleusercontent.com/d/1AcUlOyyBuvk1cBuEeLsAGXkZmRBGokRc=w1600",
+    "artistsText": "謝賢",
+    "statement": "《力量圖：繪畫作為具身性的抵抗》\n\n在這個網路與 AI 交織的時代，我常覺得自己被捲入一層看不見虛擬雲霧。廉價濫造的圖像侵入生活，視覺被演算法餵養推送，創作甚至被模擬取代。於是，繪畫對我而言不再只是創作形式，而成為一種回到身體的修行——一場緩慢、真實、呼吸及神經系統的對抗儀軌。\n\n我從刺青領域出發。脈動的人體成為畫布、直接與身體發生關係的創作：皮膚的延展、肌肉的溫度、疼痛顫抖，都在個人歷史中留下痕跡。這樣的經驗讓我重新理解「繪畫」，它不只是平面的操作，而是一場能量的交換。每道筆觸都與生命相連，畫面不只是被觀看，更是被「帶著身體去經驗的觀看」。\n\n鍛鍊身體的過程，也像是在雕塑意志。內在的力量被轉化成可見的外形，而刺青則像與時間的交換——每一層皮膚的顏色、每一道線條，都是個人記憶與社會文化交疊的結果。被刺青覆蓋的身體，不是遮蔽，而是一種內而外滲透的力量：它讓內在重新被看見。\n\n我筆下的人物總在拉扯之間：強壯與崩解、慾望與抵抗、表演與真實。筆觸撕扯、暴力又柔軟的能量，來自我鍛鍊時的衝突與快感，也來自對虛無的抵抗。當代的身體被訓練、被規範、被商品化，而我試著在這些縫隙裡尋找另一種「力量的形」。\n\n繪畫對我來說，是一種延遲的媒介。在所有影像都能即時生成的時代，手的速度顯得笨拙而徒勞。可正是這種徒勞，讓繪畫重新有了意義——它迫使我慢下來，用時間對抗時間。運筆的厚重、肌理的堆疊、構圖的遲疑，都是在拒絕批量生產的視覺節奏中，重新召喚觀看的身體。\n\n我並不試圖去歌頌或批判健美與刺青文化。它們對我而言，只是兩種映照自身的技術：一種在外在形體中鍛造意志，另一種在皮膚之下封存記憶。透過它們，我看見自己在當代生存的掙扎與矛盾，也看見那股介於內外之間、搏動的生命張力。\n\n最終，我想畫的不只是肌肉的線條、圖騰造型，而是一種「力量的譜系」——那股仍在脈動、仍在抵抗虛無的身體語言，是我與世界搏鬥的力量圖。"
+  },
+  "artists": [
+    {
+      "id": "A001",
+      "name": "謝賢| HSIEH, HSIEN",
+      "coreName": "謝賢",
+      "slug": "/謝賢",
+      "portrait": "https://lh3.googleusercontent.com/d/1dyyhe4--D-thvHm65vKj2viNbCJHr2nM=w1600"
+    }
+  ],
+  "media": [
+    {
+      "id": "MED-0025",
+      "image": "https://lh3.googleusercontent.com/d/1c6lqiGX0MMB4bMZ09eZ3myvX159u-F7n=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0026",
+      "image": "https://lh3.googleusercontent.com/d/1ZQabocB55s4l2zIMrKm9EBhDET5bZmNl=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0027",
+      "image": "https://lh3.googleusercontent.com/d/1ZpHnIEOK0YvhfIkkiomdAJ42JhZzVfKk=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0028",
+      "image": "https://lh3.googleusercontent.com/d/1PvRRZWYeuLaVn8VNU6rjC6OYZStWAJ8p=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0029",
+      "image": "https://lh3.googleusercontent.com/d/11PNkZ4Xp7WrSyiZlpG0yHgXHe6pmZzyN=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0030",
+      "image": "https://lh3.googleusercontent.com/d/1sAL7Ql0mPfsLJNg6X2V6kU_8FNaoZivF=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0031",
+      "image": "https://lh3.googleusercontent.com/d/1OAYBX5hGaMtXZ26OrHSukZzmEZ87pQPe=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0032",
+      "image": "https://lh3.googleusercontent.com/d/1_VkkBHSD1A4qYp8LG2h9XwCZB7dqTQJW=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0033",
+      "image": "https://lh3.googleusercontent.com/d/1h9vY-Inu431Id4aCWAwN_3zUpzU1b23s=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0034",
+      "image": "https://lh3.googleusercontent.com/d/17w3fdoq3TpfL3Q5eTivwPXu3HjPXwbOZ=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0035",
+      "image": "https://lh3.googleusercontent.com/d/14-CVWQUnpct-k8Pj3H3zlcJDd-lKDxeR=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0036",
+      "image": "https://lh3.googleusercontent.com/d/1mzayvC_D81MtsFNfcP1HjxDMBrHXfoee=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0037",
+      "image": "https://lh3.googleusercontent.com/d/1OHfguWxBTjDmkhWVWxQAogpkHzk1AWqo=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0038",
+      "image": "https://lh3.googleusercontent.com/d/1soTaTsT8OM8t0KHQlxbUNJUV60ZnRxFD=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0039",
+      "image": "https://lh3.googleusercontent.com/d/1XA9c9W2dxP1IehZkhzbvRXPvYYDzUZXX=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0040",
+      "image": "https://lh3.googleusercontent.com/d/1DWzrjgA9C2-_opVL6ZRtiD1WUKy2MoMW=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0041",
+      "image": "https://lh3.googleusercontent.com/d/1ta5tc83pdqWa3zf33pFXH0mciyQ6r5Wq=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0042",
+      "image": "https://lh3.googleusercontent.com/d/1Lt5pJW4BC_uf11zv5A__lEh6bvPUjQ2m=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0043",
+      "image": "https://lh3.googleusercontent.com/d/1A25tD3JW0q8E2o94I2PnPROglBqiyPiG=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0044",
+      "image": "https://lh3.googleusercontent.com/d/1aT2rIhFWAVJ08e3IiH6xRWzjyJFsNXvm=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0045",
+      "image": "https://lh3.googleusercontent.com/d/1XKm9wNDzair76fL59S43KdO_nA7GcBgH=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0046",
+      "image": "https://lh3.googleusercontent.com/d/1asT34H5SQvxmcz_-Qsr5xuzLnFWLygsu=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0047",
+      "image": "https://lh3.googleusercontent.com/d/1krWf-8-XRK4JsdL7L-T3v7auxEjCNIzo=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0048",
+      "image": "https://lh3.googleusercontent.com/d/1puMUf0NG83WNR-IbtB8VluereW_IAeo-=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0049",
+      "image": "https://lh3.googleusercontent.com/d/1TctMAOI9AXhUqEML2hsW5efnDqr8-87v=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0050",
+      "image": "https://lh3.googleusercontent.com/d/1t5lhalbT9lK6s0yuFl0O8j-zqwsmeAcm=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0051",
+      "image": "https://lh3.googleusercontent.com/d/19zOgGzI3IMHvio7LLDnIdVOXWTZMbkPx=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0052",
+      "image": "https://lh3.googleusercontent.com/d/1vzM9-Tz7PlTNFOvZgHsPUEaaWcSacRs0=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0053",
+      "image": "https://lh3.googleusercontent.com/d/1WMnVqTv4s8dCmnclLwBuFGlsjXeBQzox=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0054",
+      "image": "https://lh3.googleusercontent.com/d/1dQjfuT5pzjXBTIgDZOUuub_jVYGNn_Rv=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0055",
+      "image": "https://lh3.googleusercontent.com/d/1C-S3BsBEmIfK99kUMYzqNCVnHs1aFdv1=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0056",
+      "image": "https://lh3.googleusercontent.com/d/1kK2AArNuKZXeCF0QaET758gCJ9B236gE=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0057",
+      "image": "https://lh3.googleusercontent.com/d/1wxm3FHXKj6bNuVTz67zPWr4GE-TgT9dc=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0058",
+      "image": "https://lh3.googleusercontent.com/d/1NvTp_UJbEg-l4Ra_6GFKObPcmyJzUFfJ=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0059",
+      "image": "https://lh3.googleusercontent.com/d/1-yG31Ky6halRprhjcLyVQDhojo31-W7p=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0060",
+      "image": "https://lh3.googleusercontent.com/d/1HMuTDwaTz3Am2wqrumQmt1vjO4vMrm6X=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0061",
+      "image": "https://lh3.googleusercontent.com/d/1eG_b8g9R9rIMj6jYKGJCOBWAlt3D0Fk1=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0062",
+      "image": "https://lh3.googleusercontent.com/d/1jnQg-BxeKzj9eJRKGcYotG68aukwqu8j=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0063",
+      "image": "https://lh3.googleusercontent.com/d/1rYzUtrM-Oh2ZPW9aRA5t9b9fXXvJXWBR=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0064",
+      "image": "https://lh3.googleusercontent.com/d/10C9NusAnMebWq02vF1TwIR_mYw-r6Lcn=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0065",
+      "image": "https://lh3.googleusercontent.com/d/1nPtDzy4qZA65_rMEKVuHL_p72Q3fzVap=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0066",
+      "image": "https://lh3.googleusercontent.com/d/1amIpDsHS6_oSktl9CvfF8kThOTK_tCf0=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0067",
+      "image": "https://lh3.googleusercontent.com/d/1I4Cq1vSj84jnec85nazDTgyyA_byGuO8=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0068",
+      "image": "https://lh3.googleusercontent.com/d/1UGaEqvx6ffYPihIEVOz9filkqhiSJL1H=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0069",
+      "image": "https://lh3.googleusercontent.com/d/180ZwhdyRVyC4cEKoz2vh_vv2-ndvLw_h=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0070",
+      "image": "https://lh3.googleusercontent.com/d/13ZfNQcDYrKEhmSHyVth9MvkWG3ksJiQL=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0071",
+      "image": "https://lh3.googleusercontent.com/d/1FO4OjDPAQANtbM05Sy2NuY_xEbWXj09G=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0072",
+      "image": "https://lh3.googleusercontent.com/d/1WKuow3tnxx0VNzaHGW6gi6EEsxRaODKe=w1600",
+      "caption": ""
+    },
+    {
+      "id": "MED-0073",
+      "image": "https://lh3.googleusercontent.com/d/1KAe0WosTqxEKhXf7JAmRfvKpJpfPQjag=w1600",
+      "caption": ""
+    }
+  ]
+}
