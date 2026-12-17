@@ -9,6 +9,40 @@ initLayout('opencall');
 
 const mainEl = document.getElementById('page-main');
 
+// 徵件下載檔改由站內靜態檔案提供，避免 Google 雲端權限與 .skp / .xlsx 預覽失敗
+const LOCAL_OPENCALL_FILES = {
+  平面圖: {
+    url: './downloads/floor-plan.png',
+    downloadName: '',
+  },
+  立體圖: {
+    url: './downloads/3d-model.skp',
+    downloadName: '巷藝術-空間立體圖.skp',
+  },
+  作品清單範本: {
+    url: './downloads/artwork-list-template.xlsx',
+    downloadName: '巷藝術-作品清單範本.xlsx',
+  },
+};
+
+function resolveButtonTarget(btn) {
+  const label = String((btn && btn.label) || '').trim();
+  const rawUrl = sanitizeUrl(btn && btn.url);
+  const localFile = LOCAL_OPENCALL_FILES[label];
+
+  if (localFile && (!rawUrl || /https?:\/\/(drive|docs)\.google\.com\//i.test(rawUrl))) {
+    return {
+      url: localFile.url,
+      downloadName: localFile.downloadName,
+    };
+  }
+
+  return {
+    url: rawUrl,
+    downloadName: '',
+  };
+}
+
 async function loadOpenCall(bypassCache = false) {
   replaceContent(mainEl, createLoadingState('載入徵件公告中…'));
 
@@ -58,7 +92,12 @@ async function loadOpenCall(bypassCache = false) {
 
     // 多顆主次按鈕（第一顆深色，其餘灰色）
     const buttons = Array.isArray(post.buttons)
-      ? post.buttons.filter((b) => b && sanitizeUrl(b.url))
+      ? post.buttons
+          .map((btn) => ({
+            label: (btn && btn.label) || '查看詳情',
+            ...resolveButtonTarget(btn),
+          }))
+          .filter((btn) => Boolean(btn.url))
       : [];
 
     const actionsBlock =
@@ -66,18 +105,19 @@ async function loadOpenCall(bypassCache = false) {
         ? el(
             'div',
             { className: 'opencall-actions' },
-            buttons.map((btn, idx) =>
-              el(
-                'a',
-                {
-                  className: idx === 0 ? 'btn btn-primary' : 'btn btn-secondary',
-                  href: sanitizeUrl(btn.url),
-                  target: '_blank',
-                  rel: 'noopener noreferrer',
-                },
-                btn.label || '查看詳情'
-              )
-            )
+            buttons.map((btn, idx) => {
+              const linkAttrs = {
+                className: idx === 0 ? 'btn btn-primary' : 'btn btn-secondary',
+                href: btn.url,
+              };
+              if (btn.downloadName) {
+                linkAttrs.download = btn.downloadName;
+              } else {
+                linkAttrs.target = '_blank';
+                linkAttrs.rel = 'noopener noreferrer';
+              }
+              return el('a', linkAttrs, btn.label);
+            })
           )
         : null;
 
