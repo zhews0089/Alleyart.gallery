@@ -1,0 +1,1021 @@
+/* 各頁面專屬版面樣式與 768px 以下響應式調整 */
+
+/* =========================================================
+   1. 單一展覽頁 & 首頁當期展覽（index.html / exhibition.html）
+   ========================================================= */
+.exhibition-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 56px;
+  align-items: center;
+  margin-bottom: 72px;
+}
+
+.exhibition-hero.no-poster {
+  grid-template-columns: 1fr;
+  max-width: 820px;
+  margin: 0 auto 64px;
+  padding: 52px 44px;
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border);
+  text-align: center;
+}
+
+.exhibition-poster-wrap {
+  background-color: var(--bg-soft);
+  overflow: hidden;
+  border-radius: var(--radius-sm);
+  cursor: zoom-in;
+}
+
+.exhibition-poster {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform var(--transition-slow);
+}
+
+.exhibition-poster-wrap:hover .exhibition-poster {
+  transform: scale(1.015);
+}
+
+.exhibition-status {
+  display: inline-block;
+  font-size: 0.76rem;
+  letter-spacing: 0.18em;
+  color: var(--ink-secondary);
+  padding: 4px 12px;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  margin-bottom: 20px;
+}
+
+.exhibition-status.is-current {
+  background-color: var(--ink);
+  border-color: var(--ink);
+  color: #ffffff;
+}
+
+.exhibition-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 3.4vw, 2.7rem);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  margin-bottom: 16px;
+}
+
+.exhibition-date {
+  font-size: 0.96rem;
+  letter-spacing: 0.12em;
+  color: var(--ink-secondary);
+  margin-bottom: 22px;
+}
+
+.exhibition-artists-summary {
+  font-size: 0.92rem;
+  line-height: 1.85;
+  color: var(--ink-muted);
+}
+
+.exhibition-section {
+  padding-top: 56px;
+  margin-top: 56px;
+  border-top: 1px solid var(--border);
+}
+
+.section-heading {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  margin-bottom: 32px;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.section-heading-en {
+  font-family: var(--font-sans);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.exhibition-statement {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.exhibition-statement .prose-paragraph {
+  font-size: 1rem;
+  line-height: 2;
+  color: #242422;
+  margin-bottom: 1.35em;
+}
+
+.exhibition-statement .prose-paragraph:last-child {
+  margin-bottom: 0;
+}
+
+/* 參展藝術家圓形頭像列表 */
+.exhibition-artists-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
+  gap: 28px 20px;
+}
+
+.artist-avatar-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 12px;
+  transition: transform var(--transition-fast);
+}
+
+.artist-avatar-card:hover {
+  transform: translateY(-3px);
+}
+
+.artist-avatar-ring {
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: var(--bg-muted);
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.artist-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-base);
+}
+
+.artist-avatar-card:hover .artist-avatar-img {
+  transform: scale(1.06);
+}
+
+.artist-avatar-initial {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: var(--ink-muted);
+}
+
+.artist-avatar-name {
+  font-size: 0.9rem;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+}
+
+/* 展覽紀錄照網格 */
+.exhibition-media-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.media-photo-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: var(--bg-soft);
+  border-radius: var(--radius-sm);
+  cursor: zoom-in;
+}
+
+.media-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.media-photo-btn:hover .media-photo-img {
+  transform: scale(1.04);
+}
+
+.exhibition-back-row {
+  margin-top: 64px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: center;
+}
+
+/* =========================================================
+   2. 展覽總覽頁（exhibitions.html）
+   ========================================================= */
+.exhibitions-group + .exhibitions-group {
+  margin-top: 72px;
+  padding-top: 56px;
+  border-top: 1px solid var(--border);
+}
+
+.exhibitions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 44px 32px;
+}
+
+.exhibition-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.exhibition-card-media {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.exhibition-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition-slow);
+}
+
+.exhibition-card:hover .exhibition-card-img {
+  transform: scale(1.035);
+}
+
+.exhibition-card-placeholder {
+  width: 100%;
+  height: 100%;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(160deg, #f7f6f2 0%, #eae8e1 100%);
+}
+
+.exhibition-card-placeholder-brand {
+  font-size: 0.7rem;
+  letter-spacing: 0.22em;
+  color: var(--ink-muted);
+}
+
+.exhibition-card-placeholder-title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  letter-spacing: 0.1em;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.exhibition-card-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.exhibition-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  transition: opacity var(--transition-fast);
+}
+
+.exhibition-card:hover .exhibition-card-title {
+  opacity: 0.68;
+}
+
+.exhibition-card-date {
+  font-size: 0.84rem;
+  letter-spacing: 0.08em;
+  color: var(--ink-muted);
+}
+
+/* =========================================================
+   3. 合作藝術家總覽頁（artists.html）
+   ========================================================= */
+.artists-bg-stage {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background-color: var(--bg);
+}
+
+.artists-bg-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transform: scale(1.03);
+  transition: opacity 520ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 760ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.artists-bg-layer.is-visible {
+  opacity: 0.34;
+  transform: scale(1);
+}
+
+.artists-bg-scrim {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 50% 45%,
+    rgba(255, 255, 255, 0.52) 0%,
+    rgba(255, 255, 255, 0.82) 100%
+  );
+  opacity: 0;
+  transition: opacity 420ms ease;
+}
+
+.artists-bg-stage.has-active .artists-bg-scrim {
+  opacity: 1;
+}
+
+.artists-directory {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px 40px;
+}
+
+.artists-directory.has-hover .artist-list-link:not(.is-hovered) {
+  opacity: 0.38;
+}
+
+.artist-list-item {
+  border-bottom: 1px solid rgba(20, 20, 20, 0.1);
+}
+
+.artist-list-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 20px 6px;
+  transition: opacity var(--transition-base), transform var(--transition-base);
+}
+
+.artist-list-link:hover,
+.artist-list-link:focus-visible {
+  transform: translateX(6px);
+}
+
+.artist-list-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+}
+
+.artist-list-thumb {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: var(--bg-muted);
+  flex-shrink: 0;
+}
+
+.artist-list-name {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+
+.artist-list-arrow {
+  font-size: 1rem;
+  color: var(--ink-muted);
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity var(--transition-fast), transform var(--transition-base);
+}
+
+.artist-list-link:hover .artist-list-arrow,
+.artist-list-link:focus-visible .artist-list-arrow {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* =========================================================
+   4. 個別藝術家頁（artist.html）
+   ========================================================= */
+.artist-profile {
+  display: grid;
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 64px;
+  align-items: start;
+  margin-bottom: 84px;
+}
+
+.artist-portrait-col {
+  position: sticky;
+  top: calc(var(--header-height) + 32px);
+}
+
+.artist-portrait-frame {
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background-color: var(--bg-soft);
+  border-radius: var(--radius-sm);
+}
+
+.artist-portrait-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.artist-name {
+  font-family: var(--font-serif);
+  font-size: clamp(1.75rem, 3vw, 2.3rem);
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  line-height: 1.35;
+  margin-bottom: 28px;
+}
+
+.artist-bio {
+  margin-bottom: 40px;
+}
+
+.artist-bio .prose-paragraph {
+  font-size: 0.98rem;
+  line-height: 1.95;
+  color: #262624;
+  margin-bottom: 1.2em;
+}
+
+.artist-cv-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+
+.artist-cv-block {
+  display: grid;
+  grid-template-columns: 108px minmax(0, 1fr);
+  gap: 16px;
+}
+
+.artist-cv-title {
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--ink-muted);
+  padding-top: 3px;
+}
+
+.artist-cv-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 0.92rem;
+  line-height: 1.75;
+  color: var(--ink-secondary);
+}
+
+/* 4 欄作品瀑布流 */
+.artist-artworks-section {
+  padding-top: 56px;
+  border-top: 1px solid var(--border);
+}
+
+.artworks-masonry {
+  column-count: 4;
+  column-gap: 24px;
+}
+
+.artwork-card {
+  break-inside: avoid;
+  margin-bottom: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.artwork-image-btn {
+  display: block;
+  width: 100%;
+  overflow: hidden;
+  background-color: var(--bg-soft);
+  border-radius: var(--radius-sm);
+  cursor: zoom-in;
+}
+
+.artwork-image {
+  width: 100%;
+  height: auto;
+  transition: transform var(--transition-slow);
+}
+
+.artwork-image-btn:hover .artwork-image {
+  transform: scale(1.03);
+}
+
+.artwork-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.artwork-title {
+  font-family: var(--font-serif);
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.45;
+  color: var(--ink);
+}
+
+.artwork-details {
+  font-size: 0.8rem;
+  line-height: 1.55;
+  color: var(--ink-muted);
+}
+
+/* =========================================================
+   5. 專文列表與全螢幕閱讀器（articles.html）
+   ========================================================= */
+.articles-masonry {
+  column-count: 2;
+  column-gap: 40px;
+}
+
+.article-card {
+  break-inside: avoid;
+  margin-bottom: 40px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg);
+  overflow: hidden;
+  transition: border-color var(--transition-fast), transform var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.article-card:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.05);
+}
+
+.article-card-trigger {
+  display: block;
+  width: 100%;
+  text-align: left;
+}
+
+.article-card-cover-wrap {
+  overflow: hidden;
+  background-color: var(--bg-soft);
+}
+
+.article-card-cover {
+  width: 100%;
+  height: auto;
+  transition: transform var(--transition-slow);
+}
+
+.article-card:hover .article-card-cover {
+  transform: scale(1.025);
+}
+
+.article-card-body {
+  padding: 28px 28px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.article-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.78rem;
+  letter-spacing: 0.14em;
+  color: var(--ink-muted);
+}
+
+.article-card-category {
+  padding: 2px 10px;
+  background-color: var(--bg-soft);
+  color: var(--ink-secondary);
+}
+
+.article-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.32rem;
+  font-weight: 500;
+  line-height: 1.5;
+  letter-spacing: 0.04em;
+}
+
+.article-card-excerpt {
+  font-size: 0.92rem;
+  line-height: 1.85;
+  color: var(--ink-secondary);
+}
+
+.article-card-cta {
+  margin-top: 6px;
+  font-size: 0.84rem;
+  letter-spacing: 0.12em;
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* 全螢幕專文閱讀器（標準 position: fixed） */
+.reader-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1500;
+  background-color: rgba(20, 20, 20, 0.55);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.reader-overlay.is-open {
+  opacity: 1;
+}
+
+.reader-sheet {
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.reader-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 64px;
+  padding: 0 32px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.reader-topbar-label {
+  font-size: 0.82rem;
+  letter-spacing: 0.16em;
+  color: var(--ink-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.reader-close-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  font-size: 0.86rem;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+  transition: background-color var(--transition-fast);
+}
+
+.reader-close-btn:hover {
+  background-color: var(--bg-soft);
+}
+
+.reader-content {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 56px 28px 96px;
+}
+
+.reader-header {
+  margin-bottom: 36px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+}
+
+.reader-category {
+  display: inline-block;
+  font-size: 0.76rem;
+  letter-spacing: 0.18em;
+  color: var(--ink-muted);
+  margin-bottom: 14px;
+}
+
+.reader-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
+}
+
+.reader-author {
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+  letter-spacing: 0.06em;
+}
+
+.reader-cover-wrap {
+  margin-bottom: 40px;
+  background-color: var(--bg-soft);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.reader-cover {
+  width: 100%;
+  height: auto;
+  cursor: zoom-in;
+}
+
+.reader-author-bio {
+  margin-top: 56px;
+  padding: 24px 28px;
+  background-color: var(--bg-soft);
+  border-left: 2px solid var(--ink);
+}
+
+.reader-author-bio-label {
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  color: var(--ink-muted);
+  margin-bottom: 8px;
+}
+
+.reader-author-bio-text {
+  font-size: 0.9rem;
+  line-height: 1.85;
+  color: var(--ink-secondary);
+}
+
+/* =========================================================
+   6. 徵件公告頁（opencall.html）
+   ========================================================= */
+.opencall-banner-wrap {
+  width: 100%;
+  background-color: var(--bg-soft);
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+}
+
+.opencall-banner {
+  width: 100%;
+  max-height: 62vh;
+  object-fit: cover;
+  display: block;
+}
+
+.opencall-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 56px 28px 104px;
+}
+
+.opencall-eyebrow {
+  font-size: 0.76rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  margin-bottom: 12px;
+}
+
+.opencall-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 3.2vw, 2.35rem);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  margin-bottom: 32px;
+}
+
+.opencall-meta-box {
+  background-color: var(--bg-soft);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--ink);
+  padding: 24px 28px;
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.opencall-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.opencall-meta-label {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.opencall-meta-value {
+  color: var(--ink-secondary);
+}
+
+.opencall-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 52px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* =========================================================
+   7. 平板與手機響應式斷點
+   ========================================================= */
+@media (max-width: 1080px) {
+  .artworks-masonry {
+    column-count: 3;
+  }
+
+  .exhibitions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .artists-directory {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  /* 展覽詳情 */
+  .exhibition-hero {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin-bottom: 48px;
+  }
+
+  .exhibition-hero.no-poster {
+    padding: 36px 22px;
+    margin-bottom: 44px;
+  }
+
+  .exhibition-section {
+    padding-top: 40px;
+    margin-top: 40px;
+  }
+
+  .exhibition-artists-grid {
+    grid-template-columns: repeat(auto-fill, minmax(88px, 1fr));
+    gap: 22px 14px;
+  }
+
+  .artist-avatar-ring {
+    width: 76px;
+    height: 76px;
+  }
+
+  .exhibition-media-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  /* 展覽總覽 */
+  .exhibitions-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .exhibitions-group + .exhibitions-group {
+    margin-top: 52px;
+    padding-top: 40px;
+  }
+
+  /* 合作藝術家列表 */
+  .artists-bg-stage {
+    display: none;
+  }
+
+  .artists-directory {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .artists-directory.has-hover .artist-list-link:not(.is-hovered) {
+    opacity: 1;
+  }
+
+  .artist-list-thumb {
+    display: block;
+  }
+
+  .artist-list-link {
+    padding: 16px 4px;
+  }
+
+  .artist-list-name {
+    font-size: 1.12rem;
+  }
+
+  .artist-list-arrow {
+    opacity: 0.7;
+    transform: none;
+  }
+
+  /* 個別藝術家 */
+  .artist-profile {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    margin-bottom: 56px;
+  }
+
+  .artist-portrait-col {
+    position: static;
+    max-width: 300px;
+  }
+
+  .artist-cv-block {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .artworks-masonry {
+    column-count: 2;
+    column-gap: 16px;
+  }
+
+  .artwork-card {
+    margin-bottom: 20px;
+  }
+
+  /* 專文列表與閱讀器 */
+  .articles-masonry {
+    column-count: 1;
+  }
+
+  .article-card {
+    margin-bottom: 28px;
+  }
+
+  .article-card-body {
+    padding: 22px 20px 24px;
+  }
+
+  .reader-topbar {
+    padding: 0 18px;
+  }
+
+  .reader-content {
+    padding: 36px 20px 72px;
+  }
+
+  /* 徵件公告 */
+  .opencall-banner {
+    max-height: 44vh;
+  }
+
+  .opencall-container {
+    padding: 36px 20px 72px;
+  }
+
+  .opencall-meta-box {
+    padding: 18px 20px;
+  }
+
+  .opencall-actions .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .artworks-masonry {
+    column-count: 1;
+  }
+}
