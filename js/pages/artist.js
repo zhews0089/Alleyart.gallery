@@ -16,7 +16,7 @@ import { openLightbox } from '../lightbox.js';
 initLayout('artists');
 
 const mainEl = document.getElementById('page-main');
-const artistId = getQueryParam('id');
+const artistId = getQueryParam('id') || (mainEl && mainEl.dataset.artistId) || '';
 
 function buildCvBlock(title, items) {
   if (!Array.isArray(items)) return null;

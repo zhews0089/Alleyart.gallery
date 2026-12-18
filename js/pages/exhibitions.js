@@ -17,7 +17,7 @@ function buildExhibitionCard(item) {
   const posterUrl = resizeImageUrl(item.poster, 800);
   const title = item.title || '未命名展覽';
   const dateDisplay = item.dateDisplay || '';
-  const href = `exhibition.html?id=${encodeURIComponent(item.id || '')}`;
+  const href = item.id ? `exhibitions/${encodeURIComponent(item.id)}/` : 'exhibitions.html';
 
   const mediaNode = posterUrl
     ? el('img', {

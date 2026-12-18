@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>找不到頁面 — 巷藝術 Alley Art</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/reset.css">
+  <link rel="stylesheet" href="/css/common.css">
+  <script>
+    // 若訪客開啟剛在試算表新增、尚未產生靜態頁的展覽或藝術家網址，自動導向動態查詢頁
+    (function () {
+      var p = window.location.pathname || '';
+      var exhMatch = p.match(/\/exhibitions\/([^/]+)\/?$/);
+      if (exhMatch && exhMatch[1]) {
+        var base = p.slice(0, p.indexOf('/exhibitions/'));
+        window.location.replace(base + '/exhibition.html?id=' + encodeURIComponent(decodeURIComponent(exhMatch[1])));
+        return;
+      }
+      var artMatch = p.match(/\/artists\/([^/]+)\/?$/);
+      if (artMatch && artMatch[1]) {
+        var baseA = p.slice(0, p.indexOf('/artists/'));
+        window.location.replace(baseA + '/artist.html?id=' + encodeURIComponent(decodeURIComponent(artMatch[1])));
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+  <main id="page-main" class="site-main">
+    <div class="state-box">
+      <p class="page-eyebrow">404</p>
+      <p class="state-title">找不到這個頁面</p>
+      <p class="state-text">您造訪的連結可能已移動或不存在，請返回首頁繼續瀏覽。</p>
+      <a class="btn btn-primary" href="/index.html">返回巷藝術首頁</a>
+    </div>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script type="module">
+    import { initLayout } from '/js/layout.js';
+    initLayout('');
+  </script>
+</body>
+</html>

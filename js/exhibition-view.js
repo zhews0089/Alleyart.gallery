@@ -127,7 +127,7 @@ export function renderExhibitionView(container, data, options = {}) {
       );
 
       const href = artist.id
-        ? `artist.html?id=${encodeURIComponent(artist.id)}`
+        ? `artists/${encodeURIComponent(artist.id)}/`
         : 'artists.html';
 
       return el(

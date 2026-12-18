@@ -106,7 +106,7 @@ function renderArtistsPage(data) {
     const previewUrl =
       resizeImageUrl(artist.previewImg, 1200) || resizeImageUrl(artist.portrait, 1200);
     const thumbUrl = resizeImageUrl(artist.portrait, 200) || resizeImageUrl(artist.previewImg, 200);
-    const href = `artist.html?id=${encodeURIComponent(artist.id || '')}`;
+    const href = artist.id ? `artists/${encodeURIComponent(artist.id)}/` : 'artists.html';
 
     const linkEl = el(
       'a',

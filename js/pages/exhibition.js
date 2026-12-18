@@ -7,7 +7,7 @@ import { initLayout } from '../layout.js';
 initLayout('exhibitions');
 
 const mainEl = document.getElementById('page-main');
-const exhibitionId = getQueryParam('id');
+const exhibitionId = getQueryParam('id') || (mainEl && mainEl.dataset.exhibitionId) || '';
 
 async function loadExhibition(bypassCache = false) {
   if (!exhibitionId) {
