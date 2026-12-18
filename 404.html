@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>找不到頁面 — 巷藝術 Alley Art</title>
+  <title>頁面導向中 — 巷藝術 Alley Art</title>
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
@@ -13,20 +13,51 @@
   <link rel="stylesheet" href="/css/reset.css">
   <link rel="stylesheet" href="/css/common.css">
   <script>
-    // 若訪客開啟剛在試算表新增、尚未產生靜態頁的展覽或藝術家網址，自動導向動態查詢頁
     (function () {
-      var p = window.location.pathname || '';
-      var exhMatch = p.match(/\/exhibitions\/([^/]+)\/?$/);
+      // 由 scripts/sync-data.mjs 自動同步所有舊版 GoDaddy 藝術家 slug 與姓名對照表
+      /* SLUG_MAP:START */
+      var ARTIST_SLUG_MAP = {"謝賢":"A001","羅苡心":"A002","王毓淞":"A003","吳博融":"A004","李妍":"A005","李炘明-1":"A006","李炘明":"A006","汪冠廷-1":"A007","汪冠廷":"A007","林于哲-1":"A008","林于哲":"A008","張大仁-1":"A009","張大仁":"A009","莊品彥":"A010","shuzhewei":"A011","許哲維":"A011","郭芷伶-1":"A012","郭芷伶":"A012","郭品彤-1":"A013","郭品彤":"A013","陳羿叡-1":"A014","陳羿叡":"A014","彭于芹-1":"A015","彭于芹":"A015","曾崧耘-1":"A016","曾崧耘":"A016","馮鈺茵-1":"A017","馮鈺茵":"A017","黃柏霖":"A018","黃志翔-1":"A019","黃志翔":"A019","黃思喆-1":"A020","黃思喆":"A020","黃歆蓓-1":"A021","黃歆蓓":"A021","蔡汶澄-1":"A022","蔡汶澄":"A022","蔡昱奇-1":"A023","蔡昱奇":"A023","駱宜羚-1":"A024","駱宜羚":"A024","嚴鈴":"A025","陳皇佑":"A026","陳在寧":"A027","陳玠佑":"A029"};
+      /* SLUG_MAP:END */
+
+      var rawPath = window.location.pathname || '/';
+      var repoPrefix = '';
+      if (/^\/Alleyart\.gallery(\/|$)/i.test(rawPath)) {
+        repoPrefix = rawPath.slice(0, '/Alleyart.gallery'.length);
+        rawPath = rawPath.slice('/Alleyart.gallery'.length) || '/';
+      }
+
+      // 1. 若為剛新增、尚未產生靜態資料夾的新展覽或藝術家，自動轉向動態頁
+      var exhMatch = rawPath.match(/^\/exhibitions\/([^/]+)\/?$/i);
       if (exhMatch && exhMatch[1]) {
-        var base = p.slice(0, p.indexOf('/exhibitions/'));
-        window.location.replace(base + '/exhibition.html?id=' + encodeURIComponent(decodeURIComponent(exhMatch[1])));
+        window.location.replace(
+          repoPrefix + '/exhibition.html?id=' + encodeURIComponent(decodeURIComponent(exhMatch[1]))
+        );
         return;
       }
-      var artMatch = p.match(/\/artists\/([^/]+)\/?$/);
+      var artMatch = rawPath.match(/^\/artists\/([^/]+)\/?$/i);
       if (artMatch && artMatch[1]) {
-        var baseA = p.slice(0, p.indexOf('/artists/'));
-        window.location.replace(baseA + '/artist.html?id=' + encodeURIComponent(decodeURIComponent(artMatch[1])));
+        window.location.replace(
+          repoPrefix + '/artist.html?id=' + encodeURIComponent(decodeURIComponent(artMatch[1]))
+        );
+        return;
       }
+
+      // 2. 相容 GoDaddy 舊版根目錄藝術家網址（例如 /shuzhewei、/羅苡心、/張大仁-1）
+      var trimmed = rawPath.replace(/^\/+|\/+$/g, '');
+      if (trimmed && trimmed.indexOf('/') === -1) {
+        var decoded = trimmed;
+        try {
+          decoded = decodeURIComponent(trimmed);
+        } catch (e) {}
+        var key = decoded.trim().toLowerCase();
+        var mappedId = ARTIST_SLUG_MAP[key];
+        if (mappedId) {
+          window.location.replace(repoPrefix + '/artists/' + encodeURIComponent(mappedId) + '/');
+          return;
+        }
+      }
+
+      document.title = '找不到頁面 — 巷藝術 Alley Art';
     })();
   </script>
 </head>

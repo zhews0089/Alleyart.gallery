@@ -31,12 +31,12 @@ jobs:
 
       - name: Commit and push updated data and SEO files
         run: |
-          if [ -z "$(git status --porcelain data/ exhibitions/ artists/ sitemap.xml robots.txt index.html opencall.html)" ]; then
+          if [ -z "$(git status --porcelain data/ exhibitions/ artists/ sitemap.xml robots.txt index.html opencall.html 404.html)" ]; then
             echo "No data or SEO changes detected."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ exhibitions/ artists/ sitemap.xml robots.txt index.html opencall.html
+          git add data/ exhibitions/ artists/ sitemap.xml robots.txt index.html opencall.html 404.html
           git commit -m "chore(data): sync gallery data, sitemap, and static share pages"
           git push

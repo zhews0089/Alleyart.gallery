@@ -488,6 +488,34 @@ function buildRobotsTxt() {
   return `User-agent: *\nAllow: /\n\nSitemap: ${SITE_ORIGIN}/sitemap.xml\n`;
 }
 
+async function sync404SlugMap(artistItems) {
+  const map = {};
+  for (const item of artistItems) {
+    const id = String(item?.id || '').trim();
+    if (!id) continue;
+    const rawSlug = String(item?.slug || '').trim().replace(/^\/+|\/+$/g, '');
+    if (rawSlug) {
+      map[rawSlug.toLowerCase()] = id;
+    }
+    const name = String(item?.name || '').trim();
+    if (name && !map[name.toLowerCase()]) {
+      map[name.toLowerCase()] = id;
+    }
+  }
+
+  const filePath = path.join(ROOT_DIR, '404.html');
+  const html = await readFile(filePath, 'utf8');
+  const pattern = /\/\* SLUG_MAP:START \*\/[\s\S]*?\/\* SLUG_MAP:END \*\//;
+  if (!pattern.test(html)) return false;
+
+  const serialized = JSON.stringify(map).replace(/<\//g, '<\\/');
+  const nextHtml = html.replace(
+    pattern,
+    `/* SLUG_MAP:START */\n      var ARTIST_SLUG_MAP = ${serialized};\n      /* SLUG_MAP:END */`
+  );
+  return writeTextIfChanged(filePath, nextHtml);
+}
+
 async function main() {
   console.log(
     FROM_LOCAL
@@ -594,9 +622,10 @@ async function main() {
   }
   changedSeoFiles += await cleanupStaleDirs(ARTISTS_DIR, validArtistDirs);
 
-  // 4. 更新首頁與徵件頁的動態 OG/JSON-LD，並產出 sitemap.xml 與 robots.txt
+  // 4. 更新首頁與徵件頁的動態 OG/JSON-LD、404 舊網址對照表，並產出 sitemap.xml 與 robots.txt
   if (await syncIndexSeo(currentExh)) changedSeoFiles++;
   if (await syncOpenCallSeo(opencall)) changedSeoFiles++;
+  if (await sync404SlugMap(artistItems)) changedSeoFiles++;
   if (await writeTextIfChanged(path.join(ROOT_DIR, 'sitemap.xml'), buildSitemapXml(exhIds, artistIds))) {
     changedSeoFiles++;
   }
