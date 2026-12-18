@@ -36,6 +36,87 @@
       "medium": "壓克力顏料、畫布",
       "dimensions": "27 x 22 cm",
       "year": "2026"
+    },
+    {
+      "id": "ART-0128",
+      "artist": "羅苡心",
+      "title": "反重",
+      "image": "https://lh3.googleusercontent.com/d/12pABqv2JZPtUk-FnikT_nHytD1pbhMEa=w1600",
+      "medium": "水性色鉛筆、紙本",
+      "dimensions": "80 公分 × 55 公分",
+      "year": "2023"
+    },
+    {
+      "id": "ART-0129",
+      "artist": "羅苡心",
+      "title": "花形系列1",
+      "image": "https://lh3.googleusercontent.com/d/1QQYaIGwkj0rDssw0eNxb1LdUwVehDgWK=w1600",
+      "medium": "油彩",
+      "dimensions": "41 公分 × 31.5 公分",
+      "year": "2024"
+    },
+    {
+      "id": "ART-0130",
+      "artist": "羅苡心",
+      "title": "花形系列2",
+      "image": "https://lh3.googleusercontent.com/d/1yLtn3W9Bp8I5Dv2GnycwefU2kd3-i57S=w1600",
+      "medium": "油彩",
+      "dimensions": "33 公分 × 45.5 公分",
+      "year": "2024"
+    },
+    {
+      "id": "ART-0131",
+      "artist": "羅苡心",
+      "title": "花形系列4",
+      "image": "https://lh3.googleusercontent.com/d/1iE2vJGhVXhfxd-RUxcwbxZpJebmFaoYF=w1600",
+      "medium": "油彩",
+      "dimensions": "27 公分 × 22 公分",
+      "year": "2024"
+    },
+    {
+      "id": "ART-0132",
+      "artist": "羅苡心",
+      "title": "謐靜",
+      "image": "https://lh3.googleusercontent.com/d/18z8KAW5xGwkCvuQ0SJsjxV2Tv3bcd2N0=w1600",
+      "medium": "油彩",
+      "dimensions": "116.5 公分 × 91 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0133",
+      "artist": "羅苡心",
+      "title": "形外之處",
+      "image": "https://lh3.googleusercontent.com/d/1X7lPbSHpFcLq6i4bWShoDRKmWVYpNMKc=w1600",
+      "medium": "油彩、碳酸鈣",
+      "dimensions": "116.5 公分 × 91 公分",
+      "year": "2025"
+    },
+    {
+      "id": "ART-0134",
+      "artist": "羅苡心",
+      "title": "原樣",
+      "image": "https://lh3.googleusercontent.com/d/1C4ZryiYt2-OgeUFfjLFReKpHGmpu198D=w1600",
+      "medium": "油彩",
+      "dimensions": "27 公分 × 22 公分",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0135",
+      "artist": "羅苡心",
+      "title": "潛在之中",
+      "image": "https://lh3.googleusercontent.com/d/16z6tsFNXGc3jTIaLm9wVkVSFiH4TqnII=w1600",
+      "medium": "油彩、碳酸鈣",
+      "dimensions": "45.5 公分 × 38 公分",
+      "year": "2026"
+    },
+    {
+      "id": "ART-0136",
+      "artist": "羅苡心",
+      "title": "一顆蘋果",
+      "image": "https://lh3.googleusercontent.com/d/1Z33sSWtXr5jXUYdqBOygjm5nDkPKl83D=w1600",
+      "medium": "鉛筆",
+      "dimensions": "13.5 公分 × 9.4 公分",
+      "year": "2025"
     }
   ]
 }
